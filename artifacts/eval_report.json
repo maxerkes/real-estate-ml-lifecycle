@@ -1,0 +1,140 @@
+{
+    "eval_version": "madrid-eval-v1",
+    "total_cases": 12,
+    "passed_cases": 12,
+    "failed_cases": 0,
+    "results": [
+        {
+            "case_id": "N01",
+            "category": "normal",
+            "expected_status": 200,
+            "actual_status": 200,
+            "prediction": 133250.94,
+            "model_version": "5",
+            "request_id": "d9d2bccd-6ac4-4d6a-90b6-1500c74001bf",
+            "reference_price": 143000.0,
+            "absolute_error": 9749.059999999998,
+            "relative_error_pct": 6.817524475524474,
+            "passed": true
+        },
+        {
+            "case_id": "N02",
+            "category": "normal",
+            "expected_status": 200,
+            "actual_status": 200,
+            "prediction": 168441.0,
+            "model_version": "5",
+            "request_id": "e34f7ff8-6873-49cb-b498-d4db4dfce578",
+            "reference_price": 179000.0,
+            "absolute_error": 10559.0,
+            "relative_error_pct": 5.8988826815642454,
+            "passed": true
+        },
+        {
+            "case_id": "N03",
+            "category": "normal",
+            "expected_status": 200,
+            "actual_status": 200,
+            "prediction": 291380.27,
+            "model_version": "5",
+            "request_id": "40d3519a-988b-4874-8c47-40fd3bef57ae",
+            "reference_price": 344000.0,
+            "absolute_error": 52619.72999999998,
+            "relative_error_pct": 15.296433139534878,
+            "passed": true
+        },
+        {
+            "case_id": "N04",
+            "category": "normal",
+            "expected_status": 200,
+            "actual_status": 200,
+            "prediction": 1016743.9,
+            "model_version": "5",
+            "request_id": "533b2dbc-e285-4f19-9f76-1091d979b898",
+            "reference_price": 860000.0,
+            "absolute_error": 156743.90000000002,
+            "relative_error_pct": 18.22603488372093,
+            "passed": true
+        },
+        {
+            "case_id": "B01",
+            "category": "boundary",
+            "expected_status": 200,
+            "actual_status": 200,
+            "prediction": 123146.25,
+            "model_version": "5",
+            "request_id": "fdd73da0-8764-4f97-b4ce-072d1b15db5b",
+            "reference_price": 81000.0,
+            "absolute_error": 42146.25,
+            "relative_error_pct": 52.03240740740741,
+            "passed": true
+        },
+        {
+            "case_id": "B02",
+            "category": "boundary",
+            "expected_status": 200,
+            "actual_status": 200,
+            "prediction": 3121130.85,
+            "model_version": "5",
+            "request_id": "f35d3e17-af61-4ce9-820a-6f00bf060fa6",
+            "reference_price": 4402000.0,
+            "absolute_error": 1280869.15,
+            "relative_error_pct": 29.097436392548836,
+            "passed": true
+        },
+        {
+            "case_id": "E01",
+            "category": "error_analysis",
+            "expected_status": 200,
+            "actual_status": 200,
+            "prediction": 641628.08,
+            "model_version": "5",
+            "request_id": "bcc64ef0-b1a9-44b1-bf0b-7bd1eb55c52e",
+            "reference_price": 118000.0,
+            "absolute_error": 523628.07999999996,
+            "relative_error_pct": 443.7526101694915,
+            "passed": true
+        },
+        {
+            "case_id": "E02",
+            "category": "error_analysis",
+            "expected_status": 200,
+            "actual_status": 200,
+            "prediction": 1483894.57,
+            "model_version": "5",
+            "request_id": "375e0f63-13c6-4aa4-9f5e-65205709257c",
+            "reference_price": 3615000.0,
+            "absolute_error": 2131105.4299999997,
+            "relative_error_pct": 58.951740802212996,
+            "passed": true
+        },
+        {
+            "case_id": "I01",
+            "category": "invalid",
+            "expected_status": 422,
+            "actual_status": 422,
+            "passed": true
+        },
+        {
+            "case_id": "I02",
+            "category": "invalid",
+            "expected_status": 422,
+            "actual_status": 422,
+            "passed": true
+        },
+        {
+            "case_id": "I03",
+            "category": "invalid",
+            "expected_status": 422,
+            "actual_status": 422,
+            "passed": true
+        },
+        {
+            "case_id": "I04",
+            "category": "invalid",
+            "expected_status": 422,
+            "actual_status": 422,
+            "passed": true
+        }
+    ]
+}

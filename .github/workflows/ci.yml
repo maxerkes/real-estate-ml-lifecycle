@@ -47,7 +47,9 @@ jobs:
             --cov=src.evaluation \
             --cov-report=term-missing \
             --cov-report=xml \
-            --junitxml=test-results.xml
+            --junitxml=test-results.xml \
+            --cov=src.models.rollback \
+            --cov=scripts.check_drift
 
       - name: Upload test reports
         if: ${{ always() && steps.pytest.outcome != 'skipped' }}

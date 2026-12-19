@@ -1,0 +1,15 @@
+{
+    "dataset": "idealista18",
+    "subset": "Madrid_Sale",
+    "year": 2018,
+    "preprocessing_version": "preprocessing-v1",
+    "feature_schema_version": "features-v1",
+    "evaluation_version": "madrid-eval-v1",
+    "hash_algorithm": "SHA256",
+    "files": {
+        "data/raw/madrid_sale.csv": "C6B5AAB9FE2715B2CBF8C675200C9B7B6A121FFB5CB55C5C5D6A3BED84417433",
+        "data/processed/train.parquet": "79AD3B785C50746A587B7413FEAE4D2F7E250A3516B60F399304E61548227132",
+        "data/processed/val.parquet": "9397EAAFDEA7EB36294A6ABBE80261315B5C67F5875892D9D8CFC69BA84365BC",
+        "data/processed/test.parquet": "E0B762FD4A1D0E4447BAF68F2A0C604A3866F89BA2E32BCE6E83522DF64C140F"
+    }
+}
