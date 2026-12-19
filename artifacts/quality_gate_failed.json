@@ -1,0 +1,26 @@
+{
+    "model_name": "madrid-price-predictor",
+    "model_version": "4",
+    "run_id": "70b796b14b1846458c930925c4d264f2",
+    "thresholds": {
+        "mae": 1000,
+        "rmse": 140000,
+        "mape": 18.0,
+        "r2": 0.9
+    },
+    "metrics": {
+        "mae": 48955.827785331196,
+        "rmse": 105547.94047559198,
+        "mape": 12.858944705158102,
+        "r2": 0.9394397413044151
+    },
+    "checks": {
+        "finite_metrics": true,
+        "mae": false,
+        "rmse": true,
+        "mape": true,
+        "r2": true,
+        "valid_predictions": true
+    },
+    "passed": false
+}

@@ -1,0 +1,15 @@
+{
+    "model_name": "madrid-price-predictor",
+    "model_version": "5",
+    "run_id": "9ba5d68d0df54b1ebe709283226e5103",
+    "test_rows": 14307,
+    "metrics": {
+        "mae": 48955.82778533119,
+        "rmse": 105547.94047559192,
+        "mape": 12.858944705158104,
+        "r2": 0.9394397413044151
+    },
+    "inference_time_sec": 0.07019444799971097,
+    "inference_time_per_row_ms": 0.004906300971532185,
+    "invalid_predictions": 0
+}

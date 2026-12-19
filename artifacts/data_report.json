@@ -1,0 +1,66 @@
+{
+    "raw_rows": 94815,
+    "clean_rows": 94814,
+    "removed_rows": 1,
+    "n_features": 36,
+    "features": [
+        "CONSTRUCTEDAREA",
+        "ROOMNUMBER",
+        "BATHNUMBER",
+        "HASTERRACE",
+        "HASLIFT",
+        "HASAIRCONDITIONING",
+        "AMENITYID",
+        "HASPARKINGSPACE",
+        "ISPARKINGSPACEINCLUDEDINPRICE",
+        "PARKINGSPACEPRICE",
+        "HASNORTHORIENTATION",
+        "HASSOUTHORIENTATION",
+        "HASEASTORIENTATION",
+        "HASWESTORIENTATION",
+        "HASBOXROOM",
+        "HASWARDROBE",
+        "HASSWIMMINGPOOL",
+        "HASDOORMAN",
+        "HASGARDEN",
+        "ISDUPLEX",
+        "ISSTUDIO",
+        "ISINTOPFLOOR",
+        "FLOORCLEAN",
+        "FLATLOCATIONID",
+        "CADCONSTRUCTIONYEAR",
+        "CADMAXBUILDINGFLOOR",
+        "CADDWELLINGCOUNT",
+        "CADASTRALQUALITYID",
+        "BUILTTYPEID_1",
+        "BUILTTYPEID_2",
+        "BUILTTYPEID_3",
+        "DISTANCE_TO_CITY_CENTER",
+        "DISTANCE_TO_METRO",
+        "DISTANCE_TO_CASTELLANA",
+        "LONGITUDE",
+        "LATITUDE"
+    ],
+    "random_state": 42,
+    "split_strategy": "group_shuffle_split",
+    "splits": {
+        "train": {
+            "rows": 66254,
+            "unique_assets": 53062,
+            "mean_price": 395232.0765538684,
+            "median_price": 263000.0
+        },
+        "val": {
+            "rows": 14253,
+            "unique_assets": 11370,
+            "mean_price": 396300.0070160668,
+            "median_price": 260000.0
+        },
+        "test": {
+            "rows": 14307,
+            "unique_assets": 11371,
+            "mean_price": 400001.32802124834,
+            "median_price": 261000.0
+        }
+    }
+}
