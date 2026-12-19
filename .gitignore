@@ -23,3 +23,9 @@ airflow.db
 airflow.cfg
 airflow-webserver.pid
 airflow-scheduler.pid
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+test-results.xml
+.pytest_cache/
