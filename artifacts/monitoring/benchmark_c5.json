@@ -1,0 +1,20 @@
+{
+    "n_requests": 200,
+    "concurrency": 5,
+    "successful_requests": 200,
+    "failed_requests": 0,
+    "error_rate_pct": 0.0,
+    "duration_sec": 7.514,
+    "throughput_rps": 26.617,
+    "successful_rps": 26.617,
+    "latency_ms": {
+        "mean": 186.646,
+        "min": 100.732,
+        "p50": 187.659,
+        "p95": 213.256,
+        "p99": 218.219,
+        "max": 234.887
+    },
+    "model_version": "5",
+    "service_version": "1.1.0"
+}

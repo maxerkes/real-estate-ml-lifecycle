@@ -1,0 +1,1318 @@
+﻿docker : INFO:     Started server process [1]
+строка:1 знак:1
++ docker logs madrid-price-api 2>&1 | Out-File -Encoding utf8 artifacts ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (INFO:     Started server process [1]:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Loading model: models:/madrid-price-predictor/5
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+{"timestamp": "2026-12-19T12:31:44.462637+00:00", "event": "http_request", "request_id": "f893732f-7a65-4b2f-a741-d08256ae9653", "method": "GET", "path": "/health", "status_code": 200, "latency_ms": 1.194, "model_version": "5"}
+{"timestamp": "2026-12-19T12:32:14.666259+00:00", "event": "http_request", "request_id": "02d27c84-d170-44fa-852c-bacd4d5c3d21", "method": "GET", "path": "/health", "status_code": 200, "latency_ms": 4.467, "model_version": "5"}
+Model loaded successfully: madrid-price-predictor, version 5
+INFO:     127.0.0.1:60858 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-19T12:32:44.898687+00:00", "event": "http_request", "request_id": "94429727-c1db-4ba7-b092-3c1c48df7107", "method": "GET", "path": "/health", "status_code": 200, "latency_ms": 3.738, "model_version": "5"}
+INFO:     127.0.0.1:45034 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:47344 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-19T12:33:15.088134+00:00", "event": "http_request", "request_id": "fd2fcf57-c85e-4644-89ec-ce7a2713b5dc", "method": "GET", "path": "/health", "status_code": 200, "latency_ms": 0.66, "model_version": "5"}
+INFO:     127.0.0.1:44908 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:58128 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41202 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41218 - "GET /version HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41228 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:41230 - "POST /predict HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:50182 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46144 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41412 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:34070 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54256 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:48984 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:48988 - "GET /version HTTP/1.1" 200 OK
+INFO:     172.17.0.1:48990 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49000 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49014 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49030 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49046 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49054 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49062 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49066 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49076 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-19T12:33:19.979929+00:00", "event": "http_request", "request_id": "b34a004b-e144-409e-a2cb-4ec6d897350d", "method": "GET", "path": "/health", "status_code": 200, "latency_ms": 0.778, "model_version": "5"}
+{"timestamp": "2026-12-19T12:33:32.339533+00:00", "event": "http_request", "request_id": "0abe34c9-4322-4aa1-81f5-36f1dc49ae14", "method": "GET", "path": "/health", "status_code": 200, "latency_ms": 0.59, "model_version": "5"}
+{"timestamp": "2026-12-19T12:33:32.343769+00:00", "event": "http_request", "request_id": "15505ad2-fe6d-4145-9b95-dbe0616faf80", "method": "GET", "path": "/version", "status_code": 200, "latency_ms": 1.739, "model_version": "5"}
+{"timestamp": "2026-12-19T12:33:32.509105+00:00", "event": "http_request", "request_id": "70ac1235-eb67-4ae6-a465-69002773a589", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 162.997, "model_version": "5"}
+{"timestamp": "2026-12-19T12:33:32.525605+00:00", "event": "http_request", "request_id": "b5dd1c9f-c6cf-4d78-8e43-3569ccecebc2", "method": "POST", "path": "/predict", "status_code": 422, "latency_ms": 1.0, "model_version": "5"}
+{"timestamp": "2026-12-19T12:33:45.275261+00:00", "event": "http_request", "request_id": "4af21f01-8d20-4a01-a2ce-60a98f728c35", "method": "GET", "path": "/health", "status_code": 200, "latency_ms": 0.589, "model_version": "5"}
+{"timestamp": "2026-12-19T12:34:15.451862+00:00", "event": "http_request", "request_id": "0a5947e3-cd05-4fe5-a010-fd6dcfc2906d", "method": "GET", "path": "/health", "status_code": 200, "latency_ms": 0.668, "model_version": "5"}
+{"timestamp": "2026-12-19T12:34:45.631163+00:00", "event": "http_request", "request_id": "596d22c7-6b26-404f-a5d5-360e4fa1e412", "method": "GET", "path": "/health", "status_code": 200, "latency_ms": 0.582, "model_version": "5"}
+INFO:     172.17.0.1:49088 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-19T12:35:15.823082+00:00", "event": "http_request", "request_id": "4b3a9702-6546-417b-be2a-e619acead598", "method": "GET", "path": "/health", "status_code": 200, "latency_ms": 0.755, "model_version": "5"}
+{"timestamp": "2026-12-19T12:35:46.007654+00:00", "event": "http_request", "request_id": "49194224-51e3-4065-9c0b-2fb8ae01cff6", "method": "GET", "path": "/health", "status_code": 200, "latency_ms": 1.925, "model_version": "5"}
+{"timestamp": "2026-12-19T12:35:58.833397+00:00", "event": "http_request", "request_id": "1899be62-90fa-4cf8-b567-c2e415b87a0b", "method": "GET", "path": "/health", "status_code": 200, "latency_ms": 0.634, "model_version": "5"}
+{"timestamp": "2026-12-19T12:35:58.836572+00:00", "event": "http_request", "request_id": "de0e91ff-90f1-4184-92bb-31056bcd488b", "method": "GET", "path": "/version", "status_code": 200, "latency_ms": 0.678, "model_version": "5"}
+{"timestamp": "2026-12-19T12:35:58.899045+00:00", "event": "http_request", "request_id": "ebca3402-1054-4dfd-ac92-4fc23b11dcee", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 38.344, "model_version": "5"}
+{"timestamp": "2026-12-19T12:35:58.958045+00:00", "event": "http_request", "request_id": "2c6eca91-8679-465b-8bdc-96903f18a707", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 35.484, "model_version": "5"}
+INFO:     172.17.0.1:49094 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49102 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-19T12:35:58.991872+00:00", "event": "http_request", "request_id": "4770a242-5f1d-44bd-a6c3-a346565a495c", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.841, "model_version": "5"}
+{"timestamp": "2026-12-19T12:35:59.048284+00:00", "event": "http_request", "request_id": "eaf81bbf-f2a2-485c-9e2b-a53fe958341c", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 33.632, "model_version": "5"}
+{"timestamp": "2026-12-19T12:35:59.081665+00:00", "event": "http_request", "request_id": "a14d2ab3-96ef-4efa-be29-49ca800c5d58", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.364, "model_version": "5"}
+{"timestamp": "2026-12-19T12:35:59.138633+00:00", "event": "http_request", "request_id": "e32050b1-dab9-46c5-bbda-11de5a74328a", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.681, "model_version": "5"}
+{"timestamp": "2026-12-19T12:35:59.171899+00:00", "event": "http_request", "request_id": "43daa946-d2aa-4093-9a07-a4dfa0c3dfc2", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.291, "model_version": "5"}
+{"timestamp": "2026-12-19T12:35:59.206046+00:00", "event": "http_request", "request_id": "d0d6d27f-4687-478c-9861-620bc95c3eae", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.767, "model_version": "5"}
+{"timestamp": "2026-12-19T12:35:59.246868+00:00", "event": "http_request", "request_id": "880a8017-205f-4ef9-85da-de7d0c9022be", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 37.309, "model_version": "5"}
+INFO:     172.17.0.1:49110 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49112 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49128 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-19T12:35:59.284102+00:00", "event": "http_request", "request_id": "25a6ecfb-6ad8-48b6-aecd-b871d9adf8dd", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 33.034, "model_version": "5"}
+{"timestamp": "2026-12-19T12:35:59.341530+00:00", "event": "http_request", "request_id": "edb4ab44-1156-4413-b58d-c236a7ebe0c1", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.69, "model_version": "5"}
+{"timestamp": "2026-12-19T12:35:59.387310+00:00", "event": "http_request", "request_id": "9c81943a-39a5-4a27-88d5-09c0b31fdace", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.186, "model_version": "5"}
+{"timestamp": "2026-12-19T12:35:59.420607+00:00", "event": "http_request", "request_id": "4de32393-2467-4923-909c-46d13abadeb4", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 30.817, "model_version": "5"}
+INFO:     172.17.0.1:49142 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49148 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49164 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49180 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49190 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49206 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49216 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49230 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49238 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49254 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49266 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49276 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49282 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49286 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49302 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49310 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49316 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49322 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49326 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49340 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49342 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49344 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49358 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49360 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-19T12:35:59.456483+00:00", "event": "http_request", "request_id": "8732cd85-d3e8-40f1-9859-6a3ae70b3119", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 33.392, "model_version": "5"}
+{"timestamp": "2026-12-19T12:35:59.493097+00:00", "event": "http_request", "request_id": "2fb8f67e-4b15-47c1-a3f4-43326d7cfcac", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 33.79, "model_version": "5"}
+INFO:     172.17.0.1:49366 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49368 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49372 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49382 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49392 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49406 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-19T12:35:59.533739+00:00", "event": "http_request", "request_id": "96957488-722d-4d20-8c4b-0021517ba34d", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 37.295, "model_version": "5"}
+{"timestamp": "2026-12-19T12:35:59.595165+00:00", "event": "http_request", "request_id": "7c00071b-5922-47e8-b7e8-377bdb4d92d8", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 37.462, "model_version": "5"}
+{"timestamp": "2026-12-19T12:35:59.654726+00:00", "event": "http_request", "request_id": "090b93f1-0644-4fe2-9cb8-f73df25466bf", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 35.592, "model_version": "5"}
+{"timestamp": "2026-12-19T12:35:59.716640+00:00", "event": "http_request", "request_id": "78ba7db3-d407-4b53-9b71-2202d1b0c082", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 35.334, "model_version": "5"}
+{"timestamp": "2026-12-19T12:35:59.778266+00:00", "event": "http_request", "request_id": "b6e0d085-e30f-4c56-8d32-0c6530cdc265", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 35.09, "model_version": "5"}
+{"timestamp": "2026-12-19T12:35:59.839111+00:00", "event": "http_request", "request_id": "186f49e7-acd6-40b4-89c1-c8b2a8408c25", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 33.665, "model_version": "5"}
+{"timestamp": "2026-12-19T12:35:59.884841+00:00", "event": "http_request", "request_id": "d8a6d1b9-ce00-4626-98ca-d8cdc1c4629c", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 33.345, "model_version": "5"}
+INFO:     172.17.0.1:49408 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-19T12:35:59.924726+00:00", "event": "http_request", "request_id": "64589348-d15a-45da-a36e-3231842550fc", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 37.491, "model_version": "5"}
+{"timestamp": "2026-12-19T12:35:59.978228+00:00", "event": "http_request", "request_id": "5292fd96-bce6-428c-9bb1-db74f14937d8", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 33.1, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:00.012955+00:00", "event": "http_request", "request_id": "d728d864-8f92-4051-a22d-a06753b5a83a", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.326, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:00.070460+00:00", "event": "http_request", "request_id": "7bc0cd21-ca47-4a11-84ee-00303ef2b86d", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.667, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:00.105535+00:00", "event": "http_request", "request_id": "431127fc-32c0-4e1e-ad21-bd57e3f5a933", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.339, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:00.163040+00:00", "event": "http_request", "request_id": "a4fa63e0-234a-4ffe-84e6-4da10c36c67f", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.274, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:00.208492+00:00", "event": "http_request", "request_id": "126f320a-23b4-4a3a-b8cd-147a09b30e12", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.412, "model_version": "5"}
+INFO:     172.17.0.1:49420 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49436 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-19T12:36:00.241406+00:00", "event": "http_request", "request_id": "75c1acd1-caf5-4be5-b74d-76718cf62ee1", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 30.981, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:00.273471+00:00", "event": "http_request", "request_id": "69d58897-26f7-4954-a49e-86c74316eab6", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 30.273, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:00.315740+00:00", "event": "http_request", "request_id": "229d5603-d604-4a47-9ba3-61eee6482574", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 30.191, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:00.362368+00:00", "event": "http_request", "request_id": "678ebb73-fa78-454d-a947-ca30d19360b9", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 30.233, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:00.395227+00:00", "event": "http_request", "request_id": "19ce0a81-53fc-4016-9937-bd6cd559b781", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 30.844, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:00.429819+00:00", "event": "http_request", "request_id": "fda12a11-497c-48a7-bab7-02b8053c43aa", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.696, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:00.487228+00:00", "event": "http_request", "request_id": "c708894d-1d34-49ea-876c-dd5aaa6d0c98", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.737, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:00.533391+00:00", "event": "http_request", "request_id": "ee6dc964-f081-44c7-98bd-897131bc7d2e", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.957, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:00.578365+00:00", "event": "http_request", "request_id": "f356a18c-d8d5-4397-b657-fc11c6bab2ca", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 30.236, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:00.611201+00:00", "event": "http_request", "request_id": "c9ce3b0a-fd2b-4428-bd7e-39d349308478", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 30.774, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:00.644452+00:00", "event": "http_request", "request_id": "44ac6d10-d889-466b-93f4-acd5392730f8", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.214, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:00.678453+00:00", "event": "http_request", "request_id": "e9ef7e3e-47c9-4d6b-a136-98e91dcb4cc5", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.981, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:00.734448+00:00", "event": "http_request", "request_id": "9d18662e-a05f-468c-95ba-7ec059d11725", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.65, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:00.778694+00:00", "event": "http_request", "request_id": "7be685d2-f7c7-41f8-96d2-eedd398769ac", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 30.625, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:00.812197+00:00", "event": "http_request", "request_id": "677f8543-db5d-42d9-924f-96eb81befb15", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.485, "model_version": "5"}
+INFO:     172.17.0.1:49446 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49452 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49458 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49464 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49474 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49484 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49490 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49492 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49508 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49524 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49526 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49540 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49554 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49556 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49570 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49582 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49596 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49600 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49604 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-19T12:36:00.858322+00:00", "event": "http_request", "request_id": "23d1a6e4-4da4-4e71-9398-597c0832635e", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.032, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:00.892539+00:00", "event": "http_request", "request_id": "c14ceb5e-2c14-4263-ba01-cdb76e90d810", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.183, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:00.926804+00:00", "event": "http_request", "request_id": "a6b68596-458a-434e-b71c-e967904e10a9", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.247, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:00.982716+00:00", "event": "http_request", "request_id": "d9e0cff7-3ca2-4043-9cd3-c5eac98c4243", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.046, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:01.024105+00:00", "event": "http_request", "request_id": "9064eabb-5c13-474e-9a66-512ceb664b6a", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 39.105, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:01.074969+00:00", "event": "http_request", "request_id": "45543f58-3c9c-4860-ab84-91f8343091b2", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.121, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:01.123323+00:00", "event": "http_request", "request_id": "a0da8d32-f12b-4252-8b87-2d2bf6d43821", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 34.413, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:01.160855+00:00", "event": "http_request", "request_id": "e304c887-960e-4e96-84bf-c72bdc399a41", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 35.446, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:01.224556+00:00", "event": "http_request", "request_id": "97366579-7937-40ed-9cf4-438b16969918", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 41.858, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:01.278613+00:00", "event": "http_request", "request_id": "e3f7c624-c8ca-4cac-ba04-beaaf52258c7", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 34.157, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:01.322160+00:00", "event": "http_request", "request_id": "4c57093f-7a27-4d2f-85ac-c4cbd5e6e6a2", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.563, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:01.366952+00:00", "event": "http_request", "request_id": "66749161-f354-45e8-9349-0016b57dd399", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 30.686, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:01.400045+00:00", "event": "http_request", "request_id": "ae9d347c-8433-4b8e-94aa-67fbd26f7eb4", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.087, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:01.446132+00:00", "event": "http_request", "request_id": "385cad18-f6ee-49db-979e-fef2529f04e5", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.668, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:01.479004+00:00", "event": "http_request", "request_id": "11af5318-4e8b-49c8-b6ad-91828e1319c4", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 30.966, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:01.523374+00:00", "event": "http_request", "request_id": "6b1b57e1-2cc7-4545-aa23-8f85c29789d6", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 30.874, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:01.570816+00:00", "event": "http_request", "request_id": "13f00e2f-fa28-4fa7-bebc-228d9f5ccb54", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.665, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:01.616798+00:00", "event": "http_request", "request_id": "47b54be3-c231-4e04-b486-825659d63bc3", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.683, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:01.648400+00:00", "event": "http_request", "request_id": "cbc46984-8855-4648-9dbe-4af5b46e9f56", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 29.699, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:01.694135+00:00", "event": "http_request", "request_id": "c6db06bd-7a52-4808-8421-29ca335f3479", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.449, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:01.726921+00:00", "event": "http_request", "request_id": "9e06652d-22ed-40f9-9672-06d2eebc06a1", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 30.841, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:01.770500+00:00", "event": "http_request", "request_id": "96caf988-521c-4194-acba-93ceab5814fb", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 30.705, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:01.804580+00:00", "event": "http_request", "request_id": "a0830574-28f2-468e-a453-0187292f5a78", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.529, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:01.837844+00:00", "event": "http_request", "request_id": "9c7dd509-c1d6-47c9-bdb1-72eade154252", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.399, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:01.870740+00:00", "event": "http_request", "request_id": "9601dc1b-7846-4834-9f01-66a1be7e98ff", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 30.927, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:01.906818+00:00", "event": "http_request", "request_id": "12955ca0-ec30-49ee-a31d-defe7b13f7dc", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 33.944, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:01.939682+00:00", "event": "http_request", "request_id": "c5432632-7bc8-4f6e-ba1b-87a041034a2f", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 30.896, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:01.972097+00:00", "event": "http_request", "request_id": "6cac6097-a82e-4f87-93c5-ebfd1e638241", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 30.569, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:02.005105+00:00", "event": "http_request", "request_id": "07310ada-3daf-4f50-b2bc-e07462a9a045", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.033, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:02.048630+00:00", "event": "http_request", "request_id": "a091da11-64e3-4efd-bea7-85c395efbae7", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.468, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:02.081831+00:00", "event": "http_request", "request_id": "726748f4-47eb-4c80-9556-56b607caedf0", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.238, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:02.114572+00:00", "event": "http_request", "request_id": "d2ba7d3e-459a-467a-9d1d-2cc57e81ed3b", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 30.723, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:02.150859+00:00", "event": "http_request", "request_id": "9552d7b5-d998-45ad-922f-f6809e87d935", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 34.289, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:02.184149+00:00", "event": "http_request", "request_id": "e76baf06-b41c-4513-90b7-d095d5556120", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.226, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:02.233926+00:00", "event": "http_request", "request_id": "a4a2832c-15fe-468b-a839-43eafda22dd1", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.1, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:02.279072+00:00", "event": "http_request", "request_id": "dc275904-cd2b-48f3-abb2-cf6ac89b7084", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 30.073, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:02.327040+00:00", "event": "http_request", "request_id": "a2a0ff0f-9343-4bf6-beb8-aca1cc2649c7", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.143, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:02.373922+00:00", "event": "http_request", "request_id": "282e9a00-09e8-466a-ac11-e3f38157fabe", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.866, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:02.419733+00:00", "event": "http_request", "request_id": "8f8c2de1-1e86-45d8-b893-da5b17fa8547", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.348, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:02.465798+00:00", "event": "http_request", "request_id": "f01b0eb2-563c-4584-a97e-1e74ca908d89", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.029, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:02.499115+00:00", "event": "http_request", "request_id": "bdf2a51c-134b-4fb8-9510-d9ac71b38e0a", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.239, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:02.532212+00:00", "event": "http_request", "request_id": "54bae535-c0de-4932-94ae-539239cacf3e", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.156, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:02.590323+00:00", "event": "http_request", "request_id": "31b64486-b0d8-4da3-a24f-d8973ccb7fc9", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.553, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:02.636113+00:00", "event": "http_request", "request_id": "af0a7c91-aab1-4bdc-a7d3-caad0cfbd552", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.083, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:02.682891+00:00", "event": "http_request", "request_id": "094861c6-ad65-41d5-9a5e-565065408b75", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.179, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:02.729380+00:00", "event": "http_request", "request_id": "7d15163f-1972-4b5e-b7f7-7b44f5784cbb", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.147, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:02.988292+00:00", "event": "http_request", "request_id": "4528070a-8804-4b4c-a040-a186617b6ecf", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 243.319, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:03.039100+00:00", "event": "http_request", "request_id": "f46f2bcc-cc9f-43c3-a252-873f0dfdf412", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.294, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:03.086008+00:00", "event": "http_request", "request_id": "e2af8e49-c50f-4d02-85bd-d51de1824c53", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.551, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:03.119242+00:00", "event": "http_request", "request_id": "59370e6e-23f9-4567-8ae8-4203a3dc5723", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.038, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:03.152479+00:00", "event": "http_request", "request_id": "63fc1a15-fab0-4e6a-a613-faa358619cda", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.079, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:03.186213+00:00", "event": "http_request", "request_id": "316546b0-f1af-4ffb-9e5e-251c376d681e", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.599, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:03.240060+00:00", "event": "http_request", "request_id": "460724a9-e6f2-460f-b19b-9be007bd5352", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.26, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:03.275173+00:00", "event": "http_request", "request_id": "edb50b03-0d3e-4fc1-9cb8-5d64654ea493", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.863, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:03.334279+00:00", "event": "http_request", "request_id": "60f9c323-5b6f-4e14-8d05-0f56d3d8f99a", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 33.899, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:03.378593+00:00", "event": "http_request", "request_id": "3168c2c7-5129-4635-b72d-debe5ac45b63", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.97, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:03.412579+00:00", "event": "http_request", "request_id": "c7e16c77-15cc-43cf-a577-0a258382d938", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.817, "model_version": "5"}
+INFO:     172.17.0.1:49606 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-19T12:36:03.446760+00:00", "event": "http_request", "request_id": "505810de-5d78-418b-b564-936009defaf5", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.105, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:03.481065+00:00", "event": "http_request", "request_id": "61eb7281-a369-4aa7-a105-1d63031ab653", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.94, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:03.534417+00:00", "event": "http_request", "request_id": "1631b391-60bb-4fcc-ae3d-42be452da568", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.968, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:03.580398+00:00", "event": "http_request", "request_id": "0ddd6306-e01c-4602-aea0-228ba7c6d7ee", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.981, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:03.614510+00:00", "event": "http_request", "request_id": "1d45cabe-3a88-4d1e-9548-e4086307ba61", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.73, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:03.673424+00:00", "event": "http_request", "request_id": "b57a6051-f89a-427a-909e-a5f5a47fa536", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.493, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:03.720206+00:00", "event": "http_request", "request_id": "0ec2fcdb-dfad-4a29-acf2-301f15257076", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.45, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:03.773533+00:00", "event": "http_request", "request_id": "ee4c26f4-17e6-4cb8-94a6-b7250707856d", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 39.769, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:03.829236+00:00", "event": "http_request", "request_id": "e1879c41-7dcf-45dd-9c39-e9d3ab16061e", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 33.251, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:03.864040+00:00", "event": "http_request", "request_id": "599ae0e3-f6b6-49b2-b35c-c622b87e7b94", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.484, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:03.898998+00:00", "event": "http_request", "request_id": "1d76ef27-0411-40fb-a1f2-34c4456fd870", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.773, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:03.951894+00:00", "event": "http_request", "request_id": "26ff9872-9baf-4789-8af2-483c23153e5c", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.626, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:03.996728+00:00", "event": "http_request", "request_id": "ff824930-cf3f-496a-be6f-88ee711ce20b", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.047, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:04.044512+00:00", "event": "http_request", "request_id": "2b96ec17-07e9-4a07-bc09-41dff1a11629", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 33.149, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:04.091351+00:00", "event": "http_request", "request_id": "202d0199-108c-4fc3-85b4-bd07a79d58ad", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 33.502, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:04.134259+00:00", "event": "http_request", "request_id": "142908ba-d506-44cb-844d-113ee588637d", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 40.747, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:04.182639+00:00", "event": "http_request", "request_id": "50e1637c-50d8-42cb-ab32-9f1603ec8bff", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.193, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:04.216969+00:00", "event": "http_request", "request_id": "280b64a2-c116-46b7-ae9f-11db4078adf1", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.152, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:04.284906+00:00", "event": "http_request", "request_id": "f8b3c7cf-33e0-405e-944d-673e078d3f91", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 41.998, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:04.337954+00:00", "event": "http_request", "request_id": "a06c5741-e0c4-4d35-b043-3b1495d0fd2e", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.978, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:04.383169+00:00", "event": "http_request", "request_id": "a8944c90-ffd5-4b54-8065-232fbd74770f", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.724, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:04.429056+00:00", "event": "http_request", "request_id": "f007721b-4507-47f5-a94e-77297e7ee08d", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.646, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:04.476103+00:00", "event": "http_request", "request_id": "a39d89a5-5477-4969-b51f-b3f093b39db3", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.038, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:04.510638+00:00", "event": "http_request", "request_id": "e175fe48-fc0b-484d-afa8-35bb088a2245", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.307, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:04.568964+00:00", "event": "http_request", "request_id": "1e631cd2-053d-44b3-aaac-a3d8bb30b613", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.075, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:04.618099+00:00", "event": "http_request", "request_id": "3752ed35-b623-44a1-939c-35d725eb827c", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 34.677, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:04.670573+00:00", "event": "http_request", "request_id": "4a8dd2b7-505c-40f9-b548-5f4f6a12729b", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 40.882, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:04.723489+00:00", "event": "http_request", "request_id": "518579ad-efce-4cf1-8aad-e8168f4b4620", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.697, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:04.757609+00:00", "event": "http_request", "request_id": "81f07e03-b5dd-4d36-b452-9a8e94fc7673", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.802, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:04.801551+00:00", "event": "http_request", "request_id": "2bb189f4-93ea-4516-bce7-9e722fb1cad0", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.288, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:04.838974+00:00", "event": "http_request", "request_id": "56850138-29c9-4732-bf16-90119281fc84", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 35.279, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:04.873096+00:00", "event": "http_request", "request_id": "eca605db-9041-462e-ab0d-2c9d4c4d0c3b", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.867, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:04.926572+00:00", "event": "http_request", "request_id": "798d2acd-06a8-4b3e-a0b4-54617f3ed889", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 33.23, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:04.973505+00:00", "event": "http_request", "request_id": "dc5770ec-3ec8-477d-9650-4a5b0a30c4af", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 33.761, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:05.018205+00:00", "event": "http_request", "request_id": "6e925d5d-09b2-4c8a-b184-99f62becbc9c", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.816, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:05.065423+00:00", "event": "http_request", "request_id": "824f3dc1-877b-48f5-b93e-918da61fdb63", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.786, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:05.111052+00:00", "event": "http_request", "request_id": "f22fcdc9-8675-4ade-a723-2be6c8010740", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.055, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:05.157714+00:00", "event": "http_request", "request_id": "90d13bb0-5817-42c9-b26d-82c31ddbb516", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.334, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:05.205155+00:00", "event": "http_request", "request_id": "477c1676-e147-45fa-8028-87ce0ddb68ea", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 33.835, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:05.250170+00:00", "event": "http_request", "request_id": "ac24577d-ce4e-4988-99b0-07c775639599", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.128, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:05.296895+00:00", "event": "http_request", "request_id": "98840e16-5a1c-44ff-84f9-a8a419cf72fe", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.549, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:05.331333+00:00", "event": "http_request", "request_id": "0cb1b95f-c54c-4cb2-ab4b-2b51a92103ba", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.12, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:05.365622+00:00", "event": "http_request", "request_id": "a0a6b872-39b7-4370-9afb-68065ad6c2a7", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.992, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:05.421607+00:00", "event": "http_request", "request_id": "a57e8ebf-e9fc-4430-9e74-277bf70a1faa", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.873, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:05.467031+00:00", "event": "http_request", "request_id": "37fe2505-b1ee-493b-9a3a-400d7656cfd5", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.392, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:05.514430+00:00", "event": "http_request", "request_id": "32bb5041-a9f1-4f33-ba83-6ad7d9e4f364", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 33.279, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:05.564571+00:00", "event": "http_request", "request_id": "c2364091-70c1-47b4-9b1d-47ede76b9746", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 36.797, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:05.622522+00:00", "event": "http_request", "request_id": "a3551211-a9d3-4328-ab26-99850948174b", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.7, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:05.666096+00:00", "event": "http_request", "request_id": "a3fe4c7c-5b4d-484c-b1a7-484f441fcfa3", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 41.278, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:05.715102+00:00", "event": "http_request", "request_id": "9bc81cb8-08d1-408f-96f4-454f31e5b33f", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.608, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:05.761118+00:00", "event": "http_request", "request_id": "f6b3125b-1aad-4208-a357-f31c8c9da37a", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.109, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:05.794940+00:00", "event": "http_request", "request_id": "6e90b27d-71fd-4d23-9495-06f56e1e8cac", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.484, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:05.829033+00:00", "event": "http_request", "request_id": "d046702f-870b-47d4-a553-008fcb6493a2", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.876, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:05.884570+00:00", "event": "http_request", "request_id": "308c8e59-9c02-4108-b28b-fe1b9ce796b2", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.332, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:05.931605+00:00", "event": "http_request", "request_id": "3b9e6918-8812-4da1-a25f-4711cf4e174a", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.721, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:05.967138+00:00", "event": "http_request", "request_id": "8b128258-524a-4ad8-b110-1202b6ce098a", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 33.303, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:06.023575+00:00", "event": "http_request", "request_id": "d0a8a0ce-9cc5-4230-bd49-71f3b6efe199", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.248, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:06.070000+00:00", "event": "http_request", "request_id": "28f13c2f-e77b-4191-8796-2c8cbbdb52bb", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.591, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:06.104205+00:00", "event": "http_request", "request_id": "84d8231e-b425-40fb-9189-4942ac8b709e", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.029, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:06.137978+00:00", "event": "http_request", "request_id": "8250ad46-e1ea-41db-8584-22206a3dd6f8", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.689, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:06.194128+00:00", "event": "http_request", "request_id": "eb691737-612c-414d-9f00-865ff83f4015", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.91, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:06.248810+00:00", "event": "http_request", "request_id": "13d16753-41de-4037-942b-6552fb31a746", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 41.228, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:06.299578+00:00", "event": "http_request", "request_id": "6d46a238-ffd5-45d9-be03-7877dd727f11", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 30.517, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:06.347663+00:00", "event": "http_request", "request_id": "9b4eb1aa-acd7-4c5b-8681-e7ef8659e0ff", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.202, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:06.381702+00:00", "event": "http_request", "request_id": "6ea89483-e201-4716-80f3-db49829919ed", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.863, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:06.440197+00:00", "event": "http_request", "request_id": "bec95ca0-234b-4ceb-bd91-43c3d3a8e2eb", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.255, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:06.487343+00:00", "event": "http_request", "request_id": "bd19d2f1-3569-4785-817f-0ad67e3ec15a", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.914, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:06.522069+00:00", "event": "http_request", "request_id": "78eda4cd-f60c-440c-a113-d82a3c44f984", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.517, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:06.580095+00:00", "event": "http_request", "request_id": "94db9324-6f10-441c-9051-4431141dc356", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.604, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:06.625408+00:00", "event": "http_request", "request_id": "89e9d900-b3be-4154-a80c-9bcced60948a", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.224, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:06.659912+00:00", "event": "http_request", "request_id": "fa3899fe-935c-4ebf-8a32-213f7a770d98", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.446, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:06.719470+00:00", "event": "http_request", "request_id": "b7da4cc6-fcfc-4549-987e-e7f4d9213263", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 33.607, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:06.764497+00:00", "event": "http_request", "request_id": "98dd1517-ca21-410f-a3e4-b92ac0b22da8", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.906, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:06.798573+00:00", "event": "http_request", "request_id": "0ceb8638-d446-4442-94e9-03c060d6ddb3", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.983, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:06.833516+00:00", "event": "http_request", "request_id": "ea3c6d78-218f-46c5-becc-26d2cc64565e", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.498, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:06.892637+00:00", "event": "http_request", "request_id": "1ac31302-fa59-4313-ab72-0eb4b341d9b0", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 36.403, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:06.959366+00:00", "event": "http_request", "request_id": "f7a187f7-2072-44ff-8f5b-c425055fdac8", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 41.133, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:06.993681+00:00", "event": "http_request", "request_id": "60cd2b3c-5ce1-4041-8c39-9c71a37cd9f7", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.111, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:07.044883+00:00", "event": "http_request", "request_id": "9615535c-7c94-4dab-a307-a6ef60bf6e45", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 34.114, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:07.090269+00:00", "event": "http_request", "request_id": "63fac21a-ab1c-4c2e-bc2f-6037871e4a9f", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 43.076, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:07.135129+00:00", "event": "http_request", "request_id": "1b968019-d653-4db4-9fed-9fbc8445bbcc", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 42.522, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:07.181304+00:00", "event": "http_request", "request_id": "56530766-1b66-43a8-9a1b-9d37a25ed0a7", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.139, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:07.229007+00:00", "event": "http_request", "request_id": "dc0fb43b-10c3-4c07-936b-68c15b53808e", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 33.49, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:07.263334+00:00", "event": "http_request", "request_id": "68f7cfa4-d167-43fa-9cbf-f70f32716dff", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.199, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:07.320485+00:00", "event": "http_request", "request_id": "695f7781-8eb4-43a4-8f18-386802e280fe", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.084, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:07.355531+00:00", "event": "http_request", "request_id": "1fb92637-c89b-4cc9-9a96-3a0e81043c3f", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.91, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:07.418070+00:00", "event": "http_request", "request_id": "346494db-1f47-4f8b-9da5-2d51c807eb82", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 36.471, "model_version": "5"}
+INFO:     172.17.0.1:49622 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49628 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49636 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49646 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49650 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49666 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49674 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49676 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49684 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49696 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49698 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49708 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49710 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49724 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49730 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49734 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49746 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49762 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49778 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49784 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49790 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49806 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49822 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49828 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49836 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49840 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49846 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49852 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49866 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49874 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49882 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49886 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49892 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49894 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49908 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49920 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49926 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49932 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49940 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49942 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49946 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49948 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49954 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49964 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49970 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49980 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:49996 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50060 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50062 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50064 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50076 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50078 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50084 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50090 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50104 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50116 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50124 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50130 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50144 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50146 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50156 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50166 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50168 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50178 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50182 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50192 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50194 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50210 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50222 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50230 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50246 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50252 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50258 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50268 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50272 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50276 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50284 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50286 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50288 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50294 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50300 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50308 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50324 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50334 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50336 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50346 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50356 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50368 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50382 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50392 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50404 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50418 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50434 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50446 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50458 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50472 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50480 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50490 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50492 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50508 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50520 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50528 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50536 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50538 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50542 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50544 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50554 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50558 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50570 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50586 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50588 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50590 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50604 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50614 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50620 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50628 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50642 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50644 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50658 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50672 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50680 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50684 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50696 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50702 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50716 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53400 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53416 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53432 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53448 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53454 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53470 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53486 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53494 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53500 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53506 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53512 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53514 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53522 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-19T12:36:07.475804+00:00", "event": "http_request", "request_id": "8553187f-bb0c-4ac8-a53d-540a698f892f", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.67, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:07.510561+00:00", "event": "http_request", "request_id": "815f56fd-40da-4295-b232-35c2b856e543", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.276, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:07.568572+00:00", "event": "http_request", "request_id": "fc3e78bb-92a1-42fa-8d22-f1ae9d2bcee4", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.685, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:07.617189+00:00", "event": "http_request", "request_id": "e4b512c5-1c7e-4ac6-9a5d-11d0ad36f958", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 34.845, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:07.660329+00:00", "event": "http_request", "request_id": "533d7158-6382-4df7-b2ae-b37afe7daa56", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 40.827, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:07.706966+00:00", "event": "http_request", "request_id": "6bce4be6-c7c3-402b-b021-e31a39ac1d6d", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.887, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:07.754758+00:00", "event": "http_request", "request_id": "2f0834dd-ab1f-4133-80bd-121c1ad6d6fe", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 33.111, "model_version": "5"}
+INFO:     172.17.0.1:53524 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-19T12:36:07.798845+00:00", "event": "http_request", "request_id": "303f0613-57f8-418b-891f-06314e544008", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 30.261, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:07.848504+00:00", "event": "http_request", "request_id": "a9868b8f-6670-4107-ab9d-ab32552317ea", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 33.664, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:07.896790+00:00", "event": "http_request", "request_id": "210f5908-aab6-4e17-ae3f-49913273ae1f", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 35.743, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:07.954674+00:00", "event": "http_request", "request_id": "24a84b66-8559-4b28-a86e-7ec65229cae2", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.045, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:08.000743+00:00", "event": "http_request", "request_id": "8544bbf3-b712-428c-b35f-1ea3ffd4d2e7", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.96, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:08.039336+00:00", "event": "http_request", "request_id": "8bce37e9-e5fa-4a62-9714-b800956e4f0b", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 35.803, "model_version": "5"}
+INFO:     172.17.0.1:53534 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-19T12:36:08.103130+00:00", "event": "http_request", "request_id": "6ada1933-358e-430f-81c8-f9fbd35bd15a", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 40.975, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:08.155889+00:00", "event": "http_request", "request_id": "dc992023-9d15-4032-9dff-04100119b85d", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.297, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:08.194081+00:00", "event": "http_request", "request_id": "306fd6ec-4a59-4454-a143-97d1813698b7", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 35.562, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:08.234669+00:00", "event": "http_request", "request_id": "d014ab40-4d50-40c9-a7b0-18adc65f0f47", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 38.263, "model_version": "5"}
+INFO:     172.17.0.1:53548 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53560 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46832 - "GET /health HTTP/1.1" 200 OK
+{"timestamp": "2026-12-19T12:36:08.269123+00:00", "event": "http_request", "request_id": "80c11057-e22a-4b06-abb0-7562e7c8942b", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.242, "model_version": "5"}
+INFO:     172.17.0.1:50196 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50200 - "GET /version HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50206 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50224 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50228 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50232 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50248 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50254 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50256 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50270 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50290 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50292 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50306 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50320 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50322 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50348 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50332 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50358 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50362 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50364 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50380 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50370 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50396 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50402 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50424 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50412 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50428 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50456 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50440 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50460 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-19T12:36:08.302980+00:00", "event": "http_request", "request_id": "594c62eb-79a4-42c9-b890-6c35350e395c", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.727, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:08.357913+00:00", "event": "http_request", "request_id": "f1472334-05b0-47fd-9309-90a71cc591b6", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 33.185, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:08.393036+00:00", "event": "http_request", "request_id": "dfff393e-a995-4211-9c19-bc00f51ad8a7", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.665, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:08.449897+00:00", "event": "http_request", "request_id": "dbf9c4a7-6c90-48bf-9f1a-bfb8d42ee2dd", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.391, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:16.200699+00:00", "event": "http_request", "request_id": "058613eb-682c-4635-8408-b2f6e00493a2", "method": "GET", "path": "/health", "status_code": 200, "latency_ms": 0.594, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:20.339451+00:00", "event": "http_request", "request_id": "14373f4c-cb4c-4ed7-a63c-264559fdc270", "method": "GET", "path": "/health", "status_code": 200, "latency_ms": 1.181, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:20.368619+00:00", "event": "http_request", "request_id": "2a995248-3e57-42cb-b15f-a30340f16a51", "method": "GET", "path": "/version", "status_code": 200, "latency_ms": 0.964, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:20.421061+00:00", "event": "http_request", "request_id": "5e60e95f-a680-4e1b-a934-a50e91a3938d", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 38.042, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:20.454314+00:00", "event": "http_request", "request_id": "0bb88ce2-7f5f-405b-9e64-4cba63406a2f", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 30.963, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:20.487694+00:00", "event": "http_request", "request_id": "ee23e1bd-7255-4476-af43-3e19f9b51e10", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.259, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:20.522012+00:00", "event": "http_request", "request_id": "8e421e64-ec03-47e2-a916-05f99bdc2e92", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.099, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:20.554831+00:00", "event": "http_request", "request_id": "bd8d12d8-166e-4b91-9651-8bacc357f199", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 30.753, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:20.600139+00:00", "event": "http_request", "request_id": "fad27207-6641-4f91-9356-a4f38c256889", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 30.898, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:20.646679+00:00", "event": "http_request", "request_id": "f93181ad-0927-4ba4-9b54-a7986867d82b", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 30.932, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:20.678671+00:00", "event": "http_request", "request_id": "e9ffc345-8543-4623-9fd4-c4adf41f3836", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 30.138, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:20.723593+00:00", "event": "http_request", "request_id": "8d23910b-e056-4069-8324-4fc581b17ded", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 30.494, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:20.756617+00:00", "event": "http_request", "request_id": "22d6fc1c-7498-4e37-95d8-92733b61c794", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 31.07, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:20.856169+00:00", "event": "http_request", "request_id": "541044dc-e711-4177-8613-1b0319728f73", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 94.899, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:20.910007+00:00", "event": "http_request", "request_id": "c1e13e0d-e78e-4d08-9b0a-532d478de1c9", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 149.458, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:20.942092+00:00", "event": "http_request", "request_id": "f9b184f4-99f5-4903-ba54-cac49d54ccfc", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 171.521, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:20.944591+00:00", "event": "http_request", "request_id": "f697ab44-9a66-47aa-9c01-a78087e9350b", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 173.934, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:20.946854+00:00", "event": "http_request", "request_id": "66cb833f-38e4-45f1-8d46-90d425da3643", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 159.932, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:21.014333+00:00", "event": "http_request", "request_id": "6f1a14e7-8284-4b61-8bc4-0ca19ca32eae", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 139.924, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:21.049711+00:00", "event": "http_request", "request_id": "1d66c4a9-8d20-4d5a-b96b-17f88b15f4a8", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 107.683, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:21.115987+00:00", "event": "http_request", "request_id": "fe3d5530-871e-4cdf-92dc-a3b9ebc6197b", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 167.669, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:21.126077+00:00", "event": "http_request", "request_id": "d931152c-a125-4362-8cd5-0d3855a8769a", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 152.728, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:21.133005+00:00", "event": "http_request", "request_id": "04506227-2bdd-4ffc-bc89-1ee43e5dcc3c", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 159.57, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:21.198601+00:00", "event": "http_request", "request_id": "ae415c1e-cecc-405d-9391-7ae2ba8855aa", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 163.659, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:21.207749+00:00", "event": "http_request", "request_id": "1f29b2b6-5813-4b4c-bee0-fc90291c8583", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 130.166, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:21.255163+00:00", "event": "http_request", "request_id": "642dd901-608a-4c24-8e5b-46a4e0a0d430", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 123.616, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:21.315367+00:00", "event": "http_request", "request_id": "07df1861-563e-4563-9deb-714fdd79bc5e", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 157.449, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:21.334299+00:00", "event": "http_request", "request_id": "bc721a49-140e-4bde-85cc-c31a4a6cca95", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 175.984, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:21.373202+00:00", "event": "http_request", "request_id": "6d754724-7c94-47d5-ab4a-f151feede799", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 151.118, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:21.406002+00:00", "event": "http_request", "request_id": "b7608775-2a48-4e40-bb94-33573e780a33", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 184.229, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:21.434869+00:00", "event": "http_request", "request_id": "92eadf8a-35cc-4468-b749-5c0a3c325c43", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 134.122, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:21.487774+00:00", "event": "http_request", "request_id": "5cd1a757-167b-46ff-9c09-e24469a1fd44", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 153.678, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:21.510278+00:00", "event": "http_request", "request_id": "0ba1d6d7-c14d-4a80-adc6-5942aac0bbf5", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 148.356, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:21.560486+00:00", "event": "http_request", "request_id": "d2f0ac28-a377-4dd4-8d4e-3c2bc7e41412", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 166.192, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:21.570811+00:00", "event": "http_request", "request_id": "bb0c48bc-85c2-4fd3-8f29-21c7e4afcdda", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 154.404, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:21.644674+00:00", "event": "http_request", "request_id": "59a3e915-aeb4-4249-8090-e27b2c1768a7", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 174.41, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:21.668414+00:00", "event": "http_request", "request_id": "438304c1-942e-492c-b21f-7385428c9dd7", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 173.572, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:21.724617+00:00", "event": "http_request", "request_id": "a7a33b2c-7690-4ffa-9021-55686d5bce82", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 192.77, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:21.760818+00:00", "event": "http_request", "request_id": "0e3deb6e-8edc-437d-856d-8f2d6a4ec5e0", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 168.292, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:21.772826+00:00", "event": "http_request", "request_id": "b1250ff9-4568-4c0e-a8b8-2a01dfac0973", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 190.99, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:21.842288+00:00", "event": "http_request", "request_id": "83c28391-8f48-49cb-8bb4-9d1229afa07b", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 168.464, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:21.864883+00:00", "event": "http_request", "request_id": "1d90f058-ca5e-420d-8bc6-d61a72417020", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 178.178, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:21.935774+00:00", "event": "http_request", "request_id": "d57c0ee4-aac7-4300-bf8a-ecd13fd32b8b", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 185.737, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:21.950801+00:00", "event": "http_request", "request_id": "9cf50ec9-094f-4c11-b53d-e8ecca8511dd", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 181.354, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:21.956470+00:00", "event": "http_request", "request_id": "e25d12b4-2585-4476-a36c-fcc998b2f7a3", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 162.229, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:22.025365+00:00", "event": "http_request", "request_id": "ba6472dc-36b6-44a2-a3ba-08d18ad67a09", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 160.712, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:22.063818+00:00", "event": "http_request", "request_id": "ab55fec9-5833-4e1f-b7a0-a85d36021d3e", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 174.187, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:22.076879+00:00", "event": "http_request", "request_id": "577f680e-5c5d-430f-a0dc-6f52c0ade58a", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 130.344, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:22.134319+00:00", "event": "http_request", "request_id": "d0368648-0e32-4f28-9634-2235744dd167", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 171.51, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:22.161816+00:00", "event": "http_request", "request_id": "b4b31917-7549-4b5f-a23c-fb2f1fda9a3e", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 174.422, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:22.227867+00:00", "event": "http_request", "request_id": "bd12bb35-babd-44ba-8a5b-723a5040ee41", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 178.966, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:22.238604+00:00", "event": "http_request", "request_id": "80412ee5-29dd-41a2-91ff-5c637e8df30c", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 168.399, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:22.243407+00:00", "event": "http_request", "request_id": "fff6bd8b-86e0-4a0f-9868-0914a27716e0", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 139.659, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:22.306570+00:00", "event": "http_request", "request_id": "2bc9b59e-306d-4f31-862b-39be97221773", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 153.064, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:22.326786+00:00", "event": "http_request", "request_id": "b4ffbeae-71cb-46e7-a6e7-427a526721b8", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 127.894, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:22.420744+00:00", "event": "http_request", "request_id": "d13b3917-c372-4e8a-809c-00521d6ddf20", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 171.666, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:22.424380+00:00", "event": "http_request", "request_id": "200f4ecd-08f3-4e58-9202-d2c94baf134b", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 179.121, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:22.448287+00:00", "event": "http_request", "request_id": "72ecbd28-f1b9-4b73-94ad-d850771664a1", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 198.439, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:22.476307+00:00", "event": "http_request", "request_id": "4f625ed3-48fa-41b4-acf7-a8048b7a116f", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 160.787, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:22.502231+00:00", "event": "http_request", "request_id": "096a7d25-88ff-4209-81dd-f90deed1f059", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 167.611, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:22.568265+00:00", "event": "http_request", "request_id": "0cb6c258-d4db-45ad-baf7-90a479f99a36", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 116.544, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:22.587784+00:00", "event": "http_request", "request_id": "319d77cb-09fe-471f-b362-8d39665f13b6", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 135.692, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:22.635902+00:00", "event": "http_request", "request_id": "d11b1438-7e82-474d-9b95-31c17f4c18fd", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 158.134, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:22.671114+00:00", "event": "http_request", "request_id": "a2aca13e-557b-4dbf-9f2e-82cca09341b6", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 178.653, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:22.684279+00:00", "event": "http_request", "request_id": "19b8b943-8a80-4055-973c-6f06fb4175d8", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 165.696, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:22.749364+00:00", "event": "http_request", "request_id": "fe5793f5-be83-4b36-a889-6ef2957a93a0", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 169.425, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:22.774690+00:00", "event": "http_request", "request_id": "5dd30a08-eb7e-4b75-935b-f65a3845ec4c", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 155.157, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:22.817956+00:00", "event": "http_request", "request_id": "f064dc7f-97b8-4b65-8d2b-ce1560ea60ad", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 152.225, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:22.856405+00:00", "event": "http_request", "request_id": "8c0a393b-36fd-4c7f-bdd3-4e68a1ed79a3", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 175.859, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:22.889608+00:00", "event": "http_request", "request_id": "b1a7c379-9d6f-476c-b112-94e1be584de6", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 178.554, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:22.899105+00:00", "event": "http_request", "request_id": "f85db5e0-650d-499b-92ca-9e6f57efda3c", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 140.846, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:22.962093+00:00", "event": "http_request", "request_id": "bd72d628-44a3-4e8d-8f22-4a21259e2742", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 157.39, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:22.982414+00:00", "event": "http_request", "request_id": "5d779853-6cc4-45d9-b9d4-a9dfd4e5b3e1", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 143.455, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:23.063155+00:00", "event": "http_request", "request_id": "f4e0112b-cb6c-476d-b328-9c844e980439", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 178.059, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:23.101709+00:00", "event": "http_request", "request_id": "19955f6c-368d-4091-82c1-600867fe8e23", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 179.927, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:23.103977+00:00", "event": "http_request", "request_id": "5a80001f-d09e-4a0b-8035-46989b404840", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 182.11, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:23.120423+00:00", "event": "http_request", "request_id": "75318f5e-e182-456f-a393-53f9560e8c2a", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 150.642, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:23.173732+00:00", "event": "http_request", "request_id": "11106366-6b33-4b82-828b-29c6ffa09ea0", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 163.458, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:23.189457+00:00", "event": "http_request", "request_id": "7672a2fb-fdd6-4b7a-b72a-f8a742576b93", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 104.761, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:23.267939+00:00", "event": "http_request", "request_id": "ce7193b9-45e3-454e-8d82-8018556824c6", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 155.123, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:23.287113+00:00", "event": "http_request", "request_id": "1bc3792c-ff55-4222-a860-618699fb6f53", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 174.211, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:23.319124+00:00", "event": "http_request", "request_id": "69c4083c-0b4e-4343-8f16-4c556268749a", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 155.84, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:23.355284+00:00", "event": "http_request", "request_id": "5e4c61e1-16c7-4bb2-a6f2-204aad1a7688", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 169.536, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:23.372834+00:00", "event": "http_request", "request_id": "8822b973-eb45-483c-8a78-0dc8031dd03b", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 165.838, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:23.451754+00:00", "event": "http_request", "request_id": "f55d8270-b816-4e83-a333-b4c582ad8b6c", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 139.092, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:23.462660+00:00", "event": "http_request", "request_id": "6be05088-0ac6-4581-a42a-c0959c55868f", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 149.908, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:23.471794+00:00", "event": "http_request", "request_id": "5f210aad-61aa-4819-aab4-0f3f25368f91", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 136.789, "model_version": "5"}
+INFO:     172.17.0.1:50462 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50478 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50484 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50488 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50494 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50510 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50512 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50530 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50526 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50540 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50548 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50552 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50560 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50564 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50572 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50584 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50592 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50598 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50600 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50602 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50618 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50622 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50638 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50652 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50678 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50668 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50682 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50686 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50698 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50700 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50712 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50726 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50734 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50740 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50752 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50764 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50776 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50778 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50786 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50796 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50798 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50808 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50824 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50848 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50832 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50856 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50862 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50876 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50884 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50898 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50906 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50914 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50922 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50938 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50948 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50964 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50970 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50980 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50982 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50998 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:50996 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51006 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51016 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51032 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51054 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51044 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51070 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51084 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51080 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51096 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51106 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51124 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51120 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51134 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51136 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51152 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51164 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51172 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51170 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51180 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51196 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51200 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51210 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51208 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51242 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51226 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-19T12:36:23.560600+00:00", "event": "http_request", "request_id": "4d974662-1b01-436e-b26f-2e1f5fb3706e", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 182.824, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:23.569728+00:00", "event": "http_request", "request_id": "b551c4eb-bb12-43df-96b6-346af343a916", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 171.659, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:23.583295+00:00", "event": "http_request", "request_id": "92508686-0021-4ec1-8bdd-00deb75bcd01", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 125.776, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:23.646848+00:00", "event": "http_request", "request_id": "393887c5-8a87-4e68-86e1-57a420de8500", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 152.932, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:23.656780+00:00", "event": "http_request", "request_id": "e3635ff6-fc36-4e8c-ad1b-85a537147074", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 162.953, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:23.738349+00:00", "event": "http_request", "request_id": "c3658b9d-e74b-427f-9b7d-2b0a3e10fc66", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 158.01, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:23.745508+00:00", "event": "http_request", "request_id": "43eee0c6-9893-45fe-a890-e8ec337b8e43", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 170.607, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:23.755407+00:00", "event": "http_request", "request_id": "6dac0500-58b9-44c0-8181-db89a893e2b1", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 164.982, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:23.816524+00:00", "event": "http_request", "request_id": "2f4fded1-3901-4572-8914-faeedb47a258", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 141.192, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:23.834223+00:00", "event": "http_request", "request_id": "4ff41a17-e96a-4b13-9e7f-795f2fd21e33", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 158.569, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:23.918384+00:00", "event": "http_request", "request_id": "1b4bc80e-6ac9-4874-ad9a-b2cee7da86cc", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 148.571, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:23.923552+00:00", "event": "http_request", "request_id": "927328db-2f02-40ec-8185-9a5dce9b2deb", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 163.829, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:23.936554+00:00", "event": "http_request", "request_id": "3b12514f-c29c-4c3b-a1ca-b8e00bcee759", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 166.828, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:24.007572+00:00", "event": "http_request", "request_id": "cbdcdca0-d0d1-4729-904b-fe6830364236", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 163.693, "model_version": "5"}
+INFO:     172.17.0.1:51218 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51252 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51260 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51270 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51278 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51284 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51298 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51300 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51316 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51312 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51306 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51320 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51324 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51330 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51334 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51350 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51360 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51368 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-19T12:36:24.019804+00:00", "event": "http_request", "request_id": "ed96bb67-aa4c-4b01-a6f5-6d27f0ea30d8", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 152.689, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:24.079986+00:00", "event": "http_request", "request_id": "23911684-836e-426d-a079-9eebcd0ba92b", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 150.941, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:24.110591+00:00", "event": "http_request", "request_id": "a2e44a4b-0f05-4f38-8fff-6cbb2e6b0875", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 186.428, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:24.121167+00:00", "event": "http_request", "request_id": "c653ff05-0d7d-4409-b600-109d233c0e5b", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 176.035, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:24.198918+00:00", "event": "http_request", "request_id": "f2fe2a76-bed5-4db4-8ba5-31ea4fc64d52", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 182.95, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:24.236870+00:00", "event": "http_request", "request_id": "f7513dfd-064f-4647-993d-33f3ed4d4628", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 194.06, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:24.245063+00:00", "event": "http_request", "request_id": "973b5856-c2a7-46a3-9184-ea2e6ccd9d51", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 141.114, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:24.309548+00:00", "event": "http_request", "request_id": "f29f09bf-de6e-42e3-9a2c-0151bc98bde9", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 183.6, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:24.314872+00:00", "event": "http_request", "request_id": "44cbfd70-944f-4764-b01d-7950a921bd1c", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 167.119, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:24.420198+00:00", "event": "http_request", "request_id": "b64ef4c3-8902-4f97-bf9e-84251e5194a8", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 188.655, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:24.434361+00:00", "event": "http_request", "request_id": "8247c9f8-fd49-4946-b789-600da9247c11", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 171.942, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:24.435827+00:00", "event": "http_request", "request_id": "eeafa20f-2efc-4cca-9b72-ec89502a01c2", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 173.328, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:24.518692+00:00", "event": "http_request", "request_id": "c8f400a7-0ae8-4a29-96ed-90abbe623c63", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 192.574, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:24.525717+00:00", "event": "http_request", "request_id": "18c329d3-8daf-44d7-859f-192d1fbd8011", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 199.696, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:24.614979+00:00", "event": "http_request", "request_id": "ddff2e5a-fcb5-4602-a239-35a2f0861dc0", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 173.038, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:24.627001+00:00", "event": "http_request", "request_id": "8f764d7d-ae80-490b-96a1-7f8dc751d4ee", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 185.157, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:24.638116+00:00", "event": "http_request", "request_id": "7b45d607-a1b5-4c6a-895a-b0b42eb51acf", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 184.772, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:24.716121+00:00", "event": "http_request", "request_id": "38d79818-8d26-47bd-adb3-ab7744c0b727", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 165.268, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:24.725627+00:00", "event": "http_request", "request_id": "58cba596-6fea-4861-a791-7cff2856cdf5", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 194.033, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:24.822486+00:00", "event": "http_request", "request_id": "309d0333-3367-419d-a0fb-2b5cb7b3f936", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 187.312, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:24.825113+00:00", "event": "http_request", "request_id": "c7a91fea-5844-4aef-aa85-0f68f98c1400", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 192.442, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:24.836214+00:00", "event": "http_request", "request_id": "5e10d412-5ed3-4655-9521-54dbb3138a5a", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 189.342, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:24.916977+00:00", "event": "http_request", "request_id": "a23a8b4a-c407-4ea0-acd5-d5e016e8eccc", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 167.491, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:24.928846+00:00", "event": "http_request", "request_id": "b03e5e30-a21e-4406-aa0d-00f8587c5f9d", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 179.257, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:25.017965+00:00", "event": "http_request", "request_id": "27f8f1b0-05e8-4c2f-b973-edcddaeb5650", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 174.182, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:25.033883+00:00", "event": "http_request", "request_id": "e4406062-2d41-4e62-af66-76aea836c0fe", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 197.959, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:25.035580+00:00", "event": "http_request", "request_id": "438129f9-2cba-4a27-b723-a5c22a77a7d5", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 199.755, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:25.109192+00:00", "event": "http_request", "request_id": "e54e5e0f-81de-4d15-9e44-19e2b57facfd", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 161.033, "model_version": "5"}
+INFO:     172.17.0.1:51372 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-19T12:36:25.121243+00:00", "event": "http_request", "request_id": "6ad19b36-0750-4715-ad15-229eff32100f", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 173.182, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:25.203058+00:00", "event": "http_request", "request_id": "ef0c491a-b618-4bd3-968c-8f735c458218", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 173.035, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:25.221396+00:00", "event": "http_request", "request_id": "f400049a-b993-4013-990c-45c0a2a4d627", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 166.082, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:25.230237+00:00", "event": "http_request", "request_id": "57b3ce7c-4402-4551-8fed-9961962f8815", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 174.521, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:25.312483+00:00", "event": "http_request", "request_id": "157e29f5-53ab-44f1-9a05-110143cab325", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 176.424, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:25.321270+00:00", "event": "http_request", "request_id": "2f427fd4-b763-496e-928c-4028ac67009e", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 194.154, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:25.410318+00:00", "event": "http_request", "request_id": "f793e044-1af0-4225-8021-5980853a8fc6", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 192.989, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:25.419314+00:00", "event": "http_request", "request_id": "c47778ff-6754-4c9b-8b48-30a6321f2a43", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 182.012, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:25.426159+00:00", "event": "http_request", "request_id": "87443700-c03d-42b0-bd2a-d86b3f2a7e80", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 196.142, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:25.506927+00:00", "event": "http_request", "request_id": "ad961a40-fea9-41ef-8af9-77a95f662675", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 158.666, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:25.512355+00:00", "event": "http_request", "request_id": "4219c9a6-5220-4f70-b6e9-4c53700a3231", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 175.786, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:25.608536+00:00", "event": "http_request", "request_id": "a5e99201-b35a-4521-a920-c714b5cd03ad", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 176.587, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:25.620642+00:00", "event": "http_request", "request_id": "84eab375-0324-4fd8-acb2-4ce3a616d7e2", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 194.555, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:25.622038+00:00", "event": "http_request", "request_id": "6b1b68b7-792d-469e-883d-6dfb88451fe0", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 181.039, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:25.694697+00:00", "event": "http_request", "request_id": "8340f127-3c63-482a-bf3b-f0b603d32bab", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 154.939, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:25.712849+00:00", "event": "http_request", "request_id": "919ae1a3-97cd-4742-8a52-b4eca34dbef0", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 172.954, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:25.808588+00:00", "event": "http_request", "request_id": "37c242e0-a187-4c9e-9cb6-a70ebb515637", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 179.478, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:25.820593+00:00", "event": "http_request", "request_id": "ae7d3b9d-a49b-407b-a4e4-94cba0ce5b1e", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 190.965, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:25.822246+00:00", "event": "http_request", "request_id": "7882e7d8-74c9-4a06-b346-523e96c29f3e", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 192.525, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:25.905667+00:00", "event": "http_request", "request_id": "cae9e2d6-9d84-469b-bc54-d474a1ccb547", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 186.894, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:25.912907+00:00", "event": "http_request", "request_id": "2972f980-f5c5-44a3-80f7-1fd68d034d86", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 193.692, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:26.002589+00:00", "event": "http_request", "request_id": "aff5f310-2c5b-40f8-8fe1-3b93811c8a01", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 172.139, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:26.012143+00:00", "event": "http_request", "request_id": "23edd703-6d2b-4ab7-b37d-b168e557fd68", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 181.786, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:26.018743+00:00", "event": "http_request", "request_id": "e3cd9beb-718d-4ad7-90cd-716640979623", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 188.9, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:26.099387+00:00", "event": "http_request", "request_id": "1b95d866-862f-41a3-9ef7-ead351d9932c", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 162.587, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:26.106629+00:00", "event": "http_request", "request_id": "976713ef-5148-48ed-83e3-07472f9b519b", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 184.987, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:26.207320+00:00", "event": "http_request", "request_id": "832062af-7c76-49b2-96c0-69f4451535dd", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 183.629, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:26.213611+00:00", "event": "http_request", "request_id": "8d4b0ddd-e43a-4940-a122-bfeac6112bbc", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 182.028, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:26.219943+00:00", "event": "http_request", "request_id": "528ddaac-5ead-4593-bd4c-1d3e9285c279", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 188.233, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:26.284357+00:00", "event": "http_request", "request_id": "13197172-57a7-4228-9183-bf4569420c33", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 170.56, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:26.305068+00:00", "event": "http_request", "request_id": "17481fc9-69de-4f31-b346-6091ccc03f8c", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 176.3, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:26.373825+00:00", "event": "http_request", "request_id": "27e3a1cc-c8a8-4222-9b62-d7116f9f4384", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 158.719, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:26.412232+00:00", "event": "http_request", "request_id": "d2f10f9b-665e-4f42-be87-6540fa92cded", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 173.358, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:26.433289+00:00", "event": "http_request", "request_id": "64372438-f778-44f6-9122-b3c8426b482c", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 183.871, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:26.468372+00:00", "event": "http_request", "request_id": "537d815b-bb83-4fba-87b1-dca506220fd2", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 176.171, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:26.481304+00:00", "event": "http_request", "request_id": "f5970dd8-2181-40b8-a7e3-d3cdf2e346fb", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 160.671, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:26.557384+00:00", "event": "http_request", "request_id": "1c38066b-f5e7-4645-9f40-1761990dceb4", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 159.782, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:26.574933+00:00", "event": "http_request", "request_id": "4145cc57-3288-48ec-9057-6c0312c061bf", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 146.964, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:26.584836+00:00", "event": "http_request", "request_id": "54a6b0d4-376e-4553-9d39-545541c1600c", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 134.755, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:26.679075+00:00", "event": "http_request", "request_id": "827961e2-7932-4eef-8fc7-41dc1bea6032", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 179.424, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:26.686107+00:00", "event": "http_request", "request_id": "da92e836-57c8-4c0d-8967-0e0481de6ba9", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 186.572, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:26.714561+00:00", "event": "http_request", "request_id": "28940205-aec8-4e17-ab7d-1b606e6aefb1", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 144.59, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:26.747255+00:00", "event": "http_request", "request_id": "44e482e4-a6a1-4403-a0a5-dc58bd4f7ebf", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 164.684, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:26.765780+00:00", "event": "http_request", "request_id": "033b1a52-441a-4e56-9bca-546893916548", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 159.624, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:26.859115+00:00", "event": "http_request", "request_id": "03033cb3-4833-4e2c-9dbc-2fb78b641369", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 156.092, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:26.860558+00:00", "event": "http_request", "request_id": "1b9bdc5e-b1fa-453b-aa67-d15c179c445a", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 157.916, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:26.874903+00:00", "event": "http_request", "request_id": "137b597e-f0c8-4042-b5f9-2ad1beab9596", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 135.911, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:26.940096+00:00", "event": "http_request", "request_id": "b4df8501-afcc-4731-ac5e-305a9cbfe8fb", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 179.497, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:26.944385+00:00", "event": "http_request", "request_id": "17300504-cc5d-436e-9bba-cf87ce473db1", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 171.139, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:27.026653+00:00", "event": "http_request", "request_id": "b3d3e93f-24fa-45c7-a57e-bd3848bb67fc", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 158.839, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:27.040496+00:00", "event": "http_request", "request_id": "19f2b55c-5aac-40ab-901e-abf03eafa38f", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 124.714, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:27.041314+00:00", "event": "http_request", "request_id": "a431364d-a35b-44de-9991-d410836432da", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 147.112, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:27.118841+00:00", "event": "http_request", "request_id": "663bc5f1-38a7-42fb-8ee6-bb8f4f5ee283", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 153.82, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:27.128734+00:00", "event": "http_request", "request_id": "f9001aa3-7eab-4a61-ba3b-8bef4e1cfdc1", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 163.404, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:27.202093+00:00", "event": "http_request", "request_id": "955aa132-75ca-46ce-a2da-61a9ee30443e", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 163.538, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:27.218419+00:00", "event": "http_request", "request_id": "00bd3a55-b8a1-4666-8f3a-045e27da083a", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 167.475, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:27.223072+00:00", "event": "http_request", "request_id": "7cb8621a-d89e-48ea-bb89-3b9896a94f3c", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 145.44, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:27.281687+00:00", "event": "http_request", "request_id": "2221225c-f38a-445b-a550-87ff709ef4af", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 132.926, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:27.300332+00:00", "event": "http_request", "request_id": "327ce6d4-2fa6-43b4-b38b-2bceabf6fc01", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 151.653, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:27.396840+00:00", "event": "http_request", "request_id": "ce019dfe-7f64-4e1a-85a3-aa16ef7ebe3b", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 162.841, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:27.408664+00:00", "event": "http_request", "request_id": "17decee3-91c6-44b1-acf4-ada2715701f6", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 182.627, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:27.446006+00:00", "event": "http_request", "request_id": "d9b7cf7f-797d-4989-a3e7-ae593f5c784f", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 215.351, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:27.483937+00:00", "event": "http_request", "request_id": "03821301-0b26-46dc-b033-a7ed05b00a57", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 177.003, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:27.496982+00:00", "event": "http_request", "request_id": "7a4ae85b-6bd7-400b-a6bd-f83c67ccb94b", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 193.379, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:27.605072+00:00", "event": "http_request", "request_id": "ad8a4b25-4ee4-4eec-9614-da0702307ada", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 176.985, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:27.615477+00:00", "event": "http_request", "request_id": "479734b8-8ec4-4b09-ba7a-f43ba006ddad", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 187.036, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:27.616969+00:00", "event": "http_request", "request_id": "4e02c482-c0d5-41b7-8fae-c355b3034c1c", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 147.385, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:27.686765+00:00", "event": "http_request", "request_id": "dc330712-51fb-4e8f-9352-ee3facc8a43e", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 181.894, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:27.698724+00:00", "event": "http_request", "request_id": "53b174f4-ac3e-4685-bcab-4961794f1ce7", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 193.511, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:27.803219+00:00", "event": "http_request", "request_id": "32e1d12c-0c43-4c07-be20-1bd5fa9fddf6", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 190.972, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:27.810438+00:00", "event": "http_request", "request_id": "e0a9f57f-7de7-4664-8c53-326e4d633663", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 163.699, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:27.834710+00:00", "event": "http_request", "request_id": "082f6a8c-89b9-41bb-a690-20170ff12c73", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 187.872, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:27.874437+00:00", "event": "http_request", "request_id": "19197c2a-021e-4197-bafd-103d6e977247", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 181.235, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:27.886383+00:00", "event": "http_request", "request_id": "9c4095b0-b33e-4770-9f7e-952ca655391b", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 179.144, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:27.999070+00:00", "event": "http_request", "request_id": "6c09ca75-c421-43dc-a788-2b97a10a126d", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 166.588, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:28.013337+00:00", "event": "http_request", "request_id": "5d1aa4ab-2557-4697-9a04-911433afb7dc", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 178.846, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:28.067663+00:00", "event": "http_request", "request_id": "9e6840a3-0be2-46ac-9566-2da2165c6783", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 224.525, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:28.081624+00:00", "event": "http_request", "request_id": "7f477fbd-26a4-4422-a2e7-01072f4d9576", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 185.051, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:28.097629+00:00", "event": "http_request", "request_id": "343e5eca-c844-4982-b711-df1d78cd499e", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 200.617, "model_version": "5"}
+INFO:     172.17.0.1:51392 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51388 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51398 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51394 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51426 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51408 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51410 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51438 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51454 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51466 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51468 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51476 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51494 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51482 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51518 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51514 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51504 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51550 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51534 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51592 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51576 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51562 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51606 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51594 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51612 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51624 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51632 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51646 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51650 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51658 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51666 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51668 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51674 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51680 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51688 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51696 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51700 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51718 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51706 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51732 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51746 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51754 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51772 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51788 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51764 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51790 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51796 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51806 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51824 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51808 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51848 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51840 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51882 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51858 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51868 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51902 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51896 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51912 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51908 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51928 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51942 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51954 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51960 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51974 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:51978 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53158 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53174 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53176 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53184 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53200 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53204 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53210 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53218 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53230 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53240 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53248 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53260 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53264 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53272 - "GET /version HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53276 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53286 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53288 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53304 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53314 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53316 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53322 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53324 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53332 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53348 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53362 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-19T12:36:28.177076+00:00", "event": "http_request", "request_id": "05f6048c-70c2-4616-aa31-14b1de377864", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 171.194, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:28.182569+00:00", "event": "http_request", "request_id": "5927b840-d901-4681-af79-4411cc45c09d", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 156.218, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:28.237430+00:00", "event": "http_request", "request_id": "6c5b4635-cbc3-43ca-8231-8981f84b13fd", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 162.477, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:28.263709+00:00", "event": "http_request", "request_id": "44eba4f0-7c96-4cb7-b486-f36014a0a016", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 173.089, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:28.270317+00:00", "event": "http_request", "request_id": "c681b873-781e-4037-b396-b74a53bfdab6", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 144.933, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:35.507268+00:00", "event": "http_request", "request_id": "53eead89-1588-4b61-bd51-aa15bad81b3e", "method": "GET", "path": "/health", "status_code": 200, "latency_ms": 0.654, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:35.510278+00:00", "event": "http_request", "request_id": "2131ad59-51d1-4dcb-af5d-26c3a80ab899", "method": "GET", "path": "/version", "status_code": 200, "latency_ms": 0.524, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:35.546408+00:00", "event": "http_request", "request_id": "5ff84e21-3458-4388-a0e5-8da0f84671f5", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 33.82, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:35.580866+00:00", "event": "http_request", "request_id": "b60763a8-c9f9-4c41-9b3c-4ec08a8f9692", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.131, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:35.632828+00:00", "event": "http_request", "request_id": "fe2216a8-314c-40c2-8c56-4ad1c1825cb5", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 33.885, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:35.677137+00:00", "event": "http_request", "request_id": "7a373598-3f03-481b-be16-bb8443c1a1d7", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.241, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:35.714856+00:00", "event": "http_request", "request_id": "39990126-9e97-455b-8689-d9342becfcc8", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 35.451, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:35.768027+00:00", "event": "http_request", "request_id": "035e8994-c817-4fc5-a6a2-506277d945cf", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 30.717, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:35.817645+00:00", "event": "http_request", "request_id": "81a93a49-6af6-4539-a0bf-1e19b9459e0c", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 33.726, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:35.862578+00:00", "event": "http_request", "request_id": "1e324da9-57e8-4782-84e1-462f8684e637", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.265, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:35.909722+00:00", "event": "http_request", "request_id": "1be0eeb6-4475-4d7e-96d5-48ce64c08300", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.872, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:35.955476+00:00", "event": "http_request", "request_id": "743205c3-9cac-40e0-8d8a-db87f5d470c3", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 32.276, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:36.093126+00:00", "event": "http_request", "request_id": "6b5f929d-3fe1-4d6f-b18c-937a04d9311a", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 133.427, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:36.288590+00:00", "event": "http_request", "request_id": "8ef2c325-a515-4bf3-8d96-5501a0495740", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 319.799, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:36.303509+00:00", "event": "http_request", "request_id": "9f413d4b-1eda-4de0-8186-b6e2d0ef285f", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 334.493, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:36.363087+00:00", "event": "http_request", "request_id": "cd1ba5f2-732b-4235-8434-c8692633c71a", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 394.175, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:36.364074+00:00", "event": "http_request", "request_id": "4a676a2f-4bb7-4282-a17a-70161bdd2eac", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 393.51, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:36.366467+00:00", "event": "http_request", "request_id": "5391e7c0-fd1f-412e-bf84-af759dac8c47", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 397.36, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:36.367712+00:00", "event": "http_request", "request_id": "23f9b790-fe00-4bff-b88b-4080c3b86928", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 397.467, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:36.400672+00:00", "event": "http_request", "request_id": "63f4cabc-d8f2-419b-b61e-29afecbfe870", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 431.385, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:36.402644+00:00", "event": "http_request", "request_id": "535989fa-a921-4a46-9ec8-1939f39eeeff", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 431.985, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:36.403817+00:00", "event": "http_request", "request_id": "aeb3c299-bcf9-4bf1-9701-50ebea9cfcef", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 434.62, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:36.419566+00:00", "event": "http_request", "request_id": "aad09dfd-a449-4a76-a11e-6c85bf3c8d60", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 282.386, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:36.537739+00:00", "event": "http_request", "request_id": "30c9a00d-13e9-49aa-b0f4-17e17d359319", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 176.349, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:36.545311+00:00", "event": "http_request", "request_id": "12e49694-a135-45ae-835b-27eff8fc89c0", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 183.823, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:36.751691+00:00", "event": "http_request", "request_id": "02811adf-f1e0-470e-aa9e-65b2e4cc12d5", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 332.716, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:36.767646+00:00", "event": "http_request", "request_id": "67685df2-bc4b-446b-9388-934143d2b9f6", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 365.385, "model_version": "5"}
+INFO:     172.17.0.1:53364 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53392 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53366 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53436 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53408 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53426 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53418 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53444 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53414 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53450 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53456 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53460 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53504 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53492 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53474 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53508 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53498 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53520 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53490 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53488 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53530 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53540 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53546 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53550 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53562 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53568 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53552 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53574 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53600 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53588 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53616 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53630 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53646 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53662 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53666 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53672 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-19T12:36:36.774394+00:00", "event": "http_request", "request_id": "c50bdca2-7ab1-4510-bfc7-dbf34dc4f80c", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 372.412, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:36.775840+00:00", "event": "http_request", "request_id": "60111516-ca8c-4175-a2a6-a144f2f8b174", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 356.776, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:36.788023+00:00", "event": "http_request", "request_id": "44d53be9-44a4-4996-9e4b-26a7283e5b03", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 369.142, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:36.811285+00:00", "event": "http_request", "request_id": "92be74b9-bdcd-4e2c-9d19-930d0d17c88d", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 377.639, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:36.833732+00:00", "event": "http_request", "request_id": "8be6db35-4397-4a46-8ffd-ea27c09883bd", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 431.56, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:36.836760+00:00", "event": "http_request", "request_id": "90d4a4be-77d1-4d9e-adaa-0173df34b77a", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 434.681, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:36.850960+00:00", "event": "http_request", "request_id": "8ebb6432-af0b-41db-9275-9ab4772f21b8", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 303.172, "model_version": "5"}
+INFO:     172.17.0.1:53704 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53682 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53696 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53744 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53720 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53734 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53764 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53750 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53770 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53776 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53784 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53800 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:53794 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33822 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33794 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33810 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33844 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-19T12:36:36.858306+00:00", "event": "http_request", "request_id": "cc6fc86e-1446-4d9b-854d-d7726dd86191", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 275.726, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:36.932425+00:00", "event": "http_request", "request_id": "1b7839e4-4bac-4560-a861-751de00ca1d3", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 158.461, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:37.091551+00:00", "event": "http_request", "request_id": "35809915-63cc-4f1b-947e-f8d5e2549d28", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 271.389, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:37.163769+00:00", "event": "http_request", "request_id": "9df7cdcb-adaa-449b-90c1-9bc54479ddb2", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 323.327, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:37.182408+00:00", "event": "http_request", "request_id": "8afb37ce-f853-49f5-bb8e-911c7e93cb16", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 335.018, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:37.233160+00:00", "event": "http_request", "request_id": "1121820c-3b29-406d-b233-62400948d8a4", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 392.809, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:37.235072+00:00", "event": "http_request", "request_id": "d7b14a23-7973-4b6e-8845-641d5ee636c9", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 385.561, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:37.235972+00:00", "event": "http_request", "request_id": "4343032d-631f-46d6-9cad-e9ea21f8d8f0", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 366.641, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:37.254339+00:00", "event": "http_request", "request_id": "2c439972-aee7-4013-bdc3-7dfd33c282bd", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 404.74, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:37.277893+00:00", "event": "http_request", "request_id": "161d5bb4-fab9-46ca-8895-357385333383", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 408.661, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:37.293113+00:00", "event": "http_request", "request_id": "a10af40f-8e54-4288-a2b4-4d711bc6d4e6", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 400.104, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:37.323355+00:00", "event": "http_request", "request_id": "b5b8f8db-89e5-46e4-999e-9064f2c32359", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 377.218, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:37.340710+00:00", "event": "http_request", "request_id": "53c3b360-9863-4f80-b114-4d3f114b9a27", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 204.115, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:37.440373+00:00", "event": "http_request", "request_id": "31aafaed-6a1b-447c-9dc5-5a5da050c9a4", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 222.641, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:37.494916+00:00", "event": "http_request", "request_id": "d27fe1d1-1d5a-45aa-b41c-394df52634af", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 261.976, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:37.557243+00:00", "event": "http_request", "request_id": "91294388-0034-469d-b806-d3a00a3fc119", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 283.776, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:37.611557+00:00", "event": "http_request", "request_id": "e0f16c20-6382-486b-8a6b-cb9ba3ca1bf1", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 338.258, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:37.615249+00:00", "event": "http_request", "request_id": "84b62b89-0504-4fea-b1d4-c030fab1374b", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 341.865, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:37.660183+00:00", "event": "http_request", "request_id": "de9b2d2f-80ec-4515-9c73-6520ee8ed5e4", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 341.103, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:37.679959+00:00", "event": "http_request", "request_id": "a12071a1-d107-4711-a7fc-3414b70c553f", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 402.303, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:37.685983+00:00", "event": "http_request", "request_id": "08841e56-fbde-4480-b50c-cfd99a8b3491", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 366.99, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:37.720320+00:00", "event": "http_request", "request_id": "6e4b0911-734e-47a7-b61f-5a5534e8adf4", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 353.743, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:37.750960+00:00", "event": "http_request", "request_id": "12d87057-e31b-4d28-a22e-f03646f79e62", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 400.811, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:37.795540+00:00", "event": "http_request", "request_id": "7ade9a45-84f9-46b0-9665-4262eac9f979", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 315.127, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:37.806774+00:00", "event": "http_request", "request_id": "27023b7c-90d8-4a80-a084-a07a72b8f28d", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 280.788, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:37.813329+00:00", "event": "http_request", "request_id": "a8d61f7e-b5e3-41b8-bb44-0f3168f71a42", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 206.328, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:37.917677+00:00", "event": "http_request", "request_id": "633fb183-9841-482f-97b3-b6a4e851d375", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 258.711, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:37.989669+00:00", "event": "http_request", "request_id": "62a456b1-7f1f-4463-9dd5-346d077d7ebd", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 330.793, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:38.026250+00:00", "event": "http_request", "request_id": "15b20641-4e39-4699-933f-785135926cf3", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 306.232, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:38.058437+00:00", "event": "http_request", "request_id": "fc1a69ac-4b10-45c3-8c51-f825a3570b64", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 354.183, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:38.071415+00:00", "event": "http_request", "request_id": "5c014ca9-ab62-42bb-860e-8e952ffd0c2d", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 351.484, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:38.134012+00:00", "event": "http_request", "request_id": "2fb0e1d1-9772-4016-9898-a739c8321edf", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 347.597, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:38.137992+00:00", "event": "http_request", "request_id": "a0bcb20c-9b87-4952-a7c0-a34226bf4870", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 374.735, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:38.171995+00:00", "event": "http_request", "request_id": "c4f27439-e507-40e5-b5a4-32a56b926db1", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 320.01, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:38.177206+00:00", "event": "http_request", "request_id": "34865444-3781-4954-887a-786e70a74df8", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 331.34, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:38.203330+00:00", "event": "http_request", "request_id": "91d09727-7fcd-4ee3-8ba9-dd8bd32cf25d", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 380.24, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:38.232212+00:00", "event": "http_request", "request_id": "0d0d8abc-1bff-4a08-888c-f3be5dca4be9", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 274.42, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:38.303027+00:00", "event": "http_request", "request_id": "bb6b480d-9c85-48ba-8e3c-833fd681ff71", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 259.585, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:38.380668+00:00", "event": "http_request", "request_id": "8697a50d-3e34-4f1a-b6d2-f9b58794714b", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 304.536, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:38.394826+00:00", "event": "http_request", "request_id": "6bbe0b10-d597-442e-b6e8-a2692f1928e3", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 274.93, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:38.431177+00:00", "event": "http_request", "request_id": "68e48170-fbe1-47a4-8573-c24b131ad989", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 311.194, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:38.538011+00:00", "event": "http_request", "request_id": "3751d839-8f96-4dc4-b51e-312fa4adba04", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 372.429, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:38.591724+00:00", "event": "http_request", "request_id": "270f9739-a95c-49ee-a12a-7d9eb56d0ee6", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 388.461, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:38.597747+00:00", "event": "http_request", "request_id": "cc76a46a-f6c6-4dbd-a7ca-5ab7b89a6dc8", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 409.645, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:38.607163+00:00", "event": "http_request", "request_id": "3d5d4996-a0e7-4871-a955-791d28fb35b5", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 404.294, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:38.621546+00:00", "event": "http_request", "request_id": "c03bf5b9-1f11-4944-abe5-28eae3965ab4", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 354.867, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:38.622058+00:00", "event": "http_request", "request_id": "44215493-945b-4cec-afc7-e461f4e0b0df", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 380.424, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:38.737602+00:00", "event": "http_request", "request_id": "ffa12205-c356-4a00-ac27-497e7544a448", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 385.082, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:38.782490+00:00", "event": "http_request", "request_id": "bbe6f486-5320-415f-b5e4-1b3f8e7db686", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 356.647, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:38.795243+00:00", "event": "http_request", "request_id": "8cd4f261-7d20-4360-bda4-85b7ea380f69", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 364.735, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:38.828798+00:00", "event": "http_request", "request_id": "4850f429-d9f9-4329-95ef-2a6c696636b3", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 333.295, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:38.845885+00:00", "event": "http_request", "request_id": "9fef640e-1d29-432e-8f76-79d56ac0befa", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 257.175, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:39.010705+00:00", "event": "http_request", "request_id": "290952f8-6a8f-4b7e-910f-0cf7b7ddd692", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 399.484, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:39.044798+00:00", "event": "http_request", "request_id": "d1dc755c-f9f7-4b84-b062-313b2d44365e", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 349.488, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:39.055106+00:00", "event": "http_request", "request_id": "2dbb3ae8-e6f3-4975-aabe-6c8238636ac1", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 359.701, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:39.070008+00:00", "event": "http_request", "request_id": "9812d529-7e9f-41c3-a06d-3d5a32600a17", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 444.983, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:39.104544+00:00", "event": "http_request", "request_id": "72d9f477-5a68-4033-9e39-785b864d9d42", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 337.266, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:39.122585+00:00", "event": "http_request", "request_id": "1073b19b-b706-4b1f-b069-6d1b3a8bda64", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 497.462, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:39.190786+00:00", "event": "http_request", "request_id": "1a329236-8068-48bd-8587-5ef6815ed541", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 348.764, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:39.194447+00:00", "event": "http_request", "request_id": "dec17c0d-f5fb-4592-9558-ff23ed70bb7e", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 373.882, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:39.197838+00:00", "event": "http_request", "request_id": "ebb03bd7-bfdb-401d-afc3-6368f0866224", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 377.367, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:39.227951+00:00", "event": "http_request", "request_id": "2a806fa9-9333-473b-8ebb-7bf7d0a26b71", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 353.305, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:39.303508+00:00", "event": "http_request", "request_id": "fd84d231-2372-47a2-9655-87819e0f3d53", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 259.06, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:39.477236+00:00", "event": "http_request", "request_id": "d13e923a-3770-4032-8910-10dbc35ad9ad", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 409.068, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:39.512250+00:00", "event": "http_request", "request_id": "bfe09d96-188f-412a-891c-323a9510ac0f", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 326.941, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:39.529558+00:00", "event": "http_request", "request_id": "8cd11f51-b317-47ed-9a20-c02861c4e77f", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 345.797, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:39.545995+00:00", "event": "http_request", "request_id": "252aca65-cdba-42ed-a343-ff63196accce", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 435.23, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:39.581388+00:00", "event": "http_request", "request_id": "e4407592-c0a7-4430-982d-bc2c824d0c61", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 396.171, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:39.588156+00:00", "event": "http_request", "request_id": "21f9659b-3b65-4ea3-8fe6-9374b9a6c6a5", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 370.224, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:39.598929+00:00", "event": "http_request", "request_id": "6f8c6b1a-be33-4779-8658-ac2e3cab6599", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 380.901, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:39.607153+00:00", "event": "http_request", "request_id": "a55eeb2a-d24c-45a5-9c1f-20732790fd89", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 389.036, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:39.631377+00:00", "event": "http_request", "request_id": "a79c535a-1966-4307-8001-fbd9e693f4fd", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 360.485, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:39.649689+00:00", "event": "http_request", "request_id": "dbc11be1-26ea-46f1-8bfa-81ccd628c3ae", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 312.067, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:39.935341+00:00", "event": "http_request", "request_id": "c326895b-3a42-4d65-9854-0cd7ecb43545", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 423.206, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:39.969094+00:00", "event": "http_request", "request_id": "3d2523a6-4e0c-433a-a3a9-ab9cbe9f2627", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 376.834, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:40.052572+00:00", "event": "http_request", "request_id": "d1d7a4a5-3327-42a4-ac66-072b594422d4", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 460.503, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:40.060706+00:00", "event": "http_request", "request_id": "d2e46f54-0078-4dfd-b137-bac45bf80db8", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 468.537, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:40.099581+00:00", "event": "http_request", "request_id": "f03c32a1-efe1-4b32-8d0e-21d236b181c3", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 501.005, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:40.103056+00:00", "event": "http_request", "request_id": "ced02007-c738-466c-b27a-c0b893febbc4", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 467.992, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:40.109483+00:00", "event": "http_request", "request_id": "14057c0b-309a-49e1-b183-873eaa622b11", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 446.834, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:40.113913+00:00", "event": "http_request", "request_id": "20726bb8-099f-47cd-911b-528e5a568728", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 478.495, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:40.119960+00:00", "event": "http_request", "request_id": "d89cecb6-d2f5-4922-afea-9c169082acc0", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 490.693, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:40.135808+00:00", "event": "http_request", "request_id": "bbd8f28c-60b2-404a-bef6-a89380f154aa", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 458.185, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:40.223956+00:00", "event": "http_request", "request_id": "156b304d-fe7a-4c98-99f7-88a8693196dc", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 260.625, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:40.337621+00:00", "event": "http_request", "request_id": "cf530fa1-453f-4094-8c54-0e5199b86a1a", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 273.644, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:40.399767+00:00", "event": "http_request", "request_id": "b27f35d9-c0b3-4fed-a2d5-7c3da5dfa173", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 297.735, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:40.469400+00:00", "event": "http_request", "request_id": "79c3fbed-a035-43df-a9db-017fac3feafc", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 367.465, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:40.532620+00:00", "event": "http_request", "request_id": "b5355c7d-2cab-4514-bdd8-e99c30ad89ea", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 405.219, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:40.546111+00:00", "event": "http_request", "request_id": "31cc4daf-3e72-436c-8316-f8e3e18ea45a", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 413.695, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:40.549997+00:00", "event": "http_request", "request_id": "62f6b192-81c1-4c00-b1f4-7210ac20dfdb", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 396.19, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:40.560029+00:00", "event": "http_request", "request_id": "ab4096b0-1a8a-4106-9f95-ecb8d9739490", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 423.246, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:40.564494+00:00", "event": "http_request", "request_id": "0c9ed9de-f9c8-45f8-9442-5e98d55ecc99", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 432.033, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:40.572720+00:00", "event": "http_request", "request_id": "35bac5b4-16f6-4997-802d-cf557090590b", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 419.378, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:40.574804+00:00", "event": "http_request", "request_id": "be5eecde-a3f5-4974-8665-2e6fa49a1daa", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 322.397, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:40.695680+00:00", "event": "http_request", "request_id": "0e0d7d57-ec41-450a-beec-5e0dbca172ab", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 263.92, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:40.724283+00:00", "event": "http_request", "request_id": "94cb7175-3acb-4af1-9281-34982b6b536d", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 191.961, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:40.739708+00:00", "event": "http_request", "request_id": "bb7f8ee2-f4f0-4736-b492-ac72fe1b4f30", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 221.721, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:40.941056+00:00", "event": "http_request", "request_id": "c478949e-20ad-45cb-81b3-92fc63c01b85", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 357.957, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:40.957469+00:00", "event": "http_request", "request_id": "8e7c4aad-a837-4b6b-a7e4-f07c0a334730", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 403.731, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:40.963212+00:00", "event": "http_request", "request_id": "fc35004d-51bb-4da7-8edb-b0c32ddc4194", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 394.938, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:40.967693+00:00", "event": "http_request", "request_id": "3e7d71aa-c26b-41a7-b9aa-a8fa9e05d75f", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 384.5, "model_version": "5"}
+INFO:     172.17.0.1:33828 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33874 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33870 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33856 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33888 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33900 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33910 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33924 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33930 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33944 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33962 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33958 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33960 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33974 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33968 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33978 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:33988 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34000 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34014 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34026 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34038 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34064 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34068 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34056 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34082 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34054 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34114 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34098 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34092 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34118 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34128 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34132 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34148 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34142 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34138 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34144 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34158 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34166 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34182 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34190 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34196 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34200 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34236 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34208 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34224 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34262 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34266 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34284 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34270 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34248 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34286 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34298 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34308 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34320 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34316 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34324 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34322 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34358 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34350 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34334 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34340 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34374 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34376 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34396 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34382 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34406 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34398 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34414 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34428 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34448 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34442 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34458 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34490 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34460 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34474 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34498 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34530 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34506 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34516 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34548 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34534 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34552 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34564 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34580 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34584 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34598 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34608 - "POST /predict HTTP/1.1" 200 OK
+{"timestamp": "2026-12-19T12:36:40.977165+00:00", "event": "http_request", "request_id": "d5dd12eb-cd9d-4283-9546-38fab4bf2c1d", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 367.972, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:40.979706+00:00", "event": "http_request", "request_id": "24a7a36b-f423-4175-9840-b21321646e69", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 385.806, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:41.048952+00:00", "event": "http_request", "request_id": "ab3e1e85-9d1f-4ebe-96cd-0649d3a08ee3", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 439.412, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:41.064402+00:00", "event": "http_request", "request_id": "57ad3120-6233-47d6-b5b5-c4ac34319c3a", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 301.198, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:41.075726+00:00", "event": "http_request", "request_id": "ade2205e-4e42-4293-81cb-8841fe2d9e56", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 339.749, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:41.089677+00:00", "event": "http_request", "request_id": "328ac776-e7ad-4cb7-a3d6-1096edc71ae7", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 341.494, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:41.324264+00:00", "event": "http_request", "request_id": "967b4437-d7f6-414b-8187-ec42c9e4369e", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 350.661, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:41.342223+00:00", "event": "http_request", "request_id": "24b82229-e67a-4077-a7f7-ca1dbe0dd36a", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 285.955, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:41.378444+00:00", "event": "http_request", "request_id": "93c789ca-06e0-48b2-b628-db4411c55f5c", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 364.365, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:41.388439+00:00", "event": "http_request", "request_id": "ce0636dc-580c-471f-b81d-2316d2f77edb", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 374.454, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:41.454192+00:00", "event": "http_request", "request_id": "b9d91fde-1337-435f-9369-9353eb90129b", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 396.779, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:41.458142+00:00", "event": "http_request", "request_id": "9df99958-65d3-4143-8745-8407438b3c90", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 400.862, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:41.460399+00:00", "event": "http_request", "request_id": "e240646f-67c7-4bff-9a1a-418fe2832b70", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 396.102, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:41.471491+00:00", "event": "http_request", "request_id": "c3e96321-25a4-473a-b627-463d7d7323e6", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 390.801, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:41.479495+00:00", "event": "http_request", "request_id": "cb81ac4b-6d00-4e47-93fb-a07f7179b4e1", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 375.24, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:41.482270+00:00", "event": "http_request", "request_id": "45f6379c-a085-40ea-ac82-8e4f8cf6fbb8", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 377.67, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:41.582944+00:00", "event": "http_request", "request_id": "e29a9314-87b7-4fc9-82f0-7be3e09cc0b3", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 217.957, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:41.615001+00:00", "event": "http_request", "request_id": "ad6e40c7-d680-45e9-956d-c4f31e6537c1", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 190.089, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:41.716312+00:00", "event": "http_request", "request_id": "f86411a7-834d-4896-b82c-90cabe2a1d2d", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 264.442, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:41.855161+00:00", "event": "http_request", "request_id": "8c889c83-8156-4470-8757-240d41b06807", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 403.396, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:41.876838+00:00", "event": "http_request", "request_id": "71357cf0-dfd3-4f76-bb87-cdf4176f1f38", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 390.028, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:41.878176+00:00", "event": "http_request", "request_id": "6ffc3410-6ed1-4ea4-9349-f871fcfa6da5", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 399.291, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:41.892733+00:00", "event": "http_request", "request_id": "959917ad-544d-48fa-8bd5-954682abcfb4", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 414.034, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:41.905532+00:00", "event": "http_request", "request_id": "120a6537-60c2-40a8-87e0-5a6fc2e395d7", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 389.529, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:41.913335+00:00", "event": "http_request", "request_id": "8e49b388-06f5-4724-a761-70b778a4cfd2", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 418.157, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:41.949431+00:00", "event": "http_request", "request_id": "f4842a73-f83a-4d39-8bc1-435355a9018d", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 470.636, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:41.957168+00:00", "event": "http_request", "request_id": "2b1de84c-eec2-4535-8edf-4d2e3262495c", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 353.12, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:41.997320+00:00", "event": "http_request", "request_id": "963662b8-2d3b-4680-9568-e04e00ab87c3", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 351.06, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:42.023655+00:00", "event": "http_request", "request_id": "8b645f38-676c-45d2-af52-d145d7e9d810", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 251.645, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:42.091235+00:00", "event": "http_request", "request_id": "495d46ea-d223-4ea5-b5a4-f831f4062605", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 208.284, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:42.218797+00:00", "event": "http_request", "request_id": "16296767-bcb6-4517-930a-424008ceb943", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 301.756, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:42.239970+00:00", "event": "http_request", "request_id": "bf308509-076f-4706-a79b-757e433f6c8c", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 329.11, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:42.280685+00:00", "event": "http_request", "request_id": "d3f8b4a8-02d3-4dbe-9a5f-89adda11d8a8", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 331.689, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:42.288542+00:00", "event": "http_request", "request_id": "467ec4ad-2789-4cbc-b7da-35eeb9ea36f9", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 339.627, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:42.317245+00:00", "event": "http_request", "request_id": "59cdf24d-3ae2-4b30-9b99-d8f1fc80c515", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 368.415, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:42.334933+00:00", "event": "http_request", "request_id": "4e8650fa-85a3-420e-afbb-b8dc5ffe0c99", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 368.382, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:42.341753+00:00", "event": "http_request", "request_id": "bb49eebe-1a49-4a89-8a28-b559d029c75b", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 321.246, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:42.380809+00:00", "event": "http_request", "request_id": "34d23a29-a347-40de-abbe-c27e22148baf", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 388.031, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:42.394911+00:00", "event": "http_request", "request_id": "3b17b958-6a45-4cfd-bc16-b7338267488c", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 329.578, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:42.409645+00:00", "event": "http_request", "request_id": "2e916212-a6f4-47b4-a7ec-56eb2ea3f66f", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 273.791, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:42.496401+00:00", "event": "http_request", "request_id": "cbf729e7-b50f-4504-9e81-8cf979c3a32f", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 239.826, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:42.595824+00:00", "event": "http_request", "request_id": "b4ffefaf-ad78-4dfe-a1e8-7292d2a3218c", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 303.5, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:42.643059+00:00", "event": "http_request", "request_id": "b9da2e90-e611-4f00-a890-5d64df7a1345", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 321.703, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:42.655101+00:00", "event": "http_request", "request_id": "13ba12c1-0da1-435a-8dd6-27c1275bec5b", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 309.045, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:42.682938+00:00", "event": "http_request", "request_id": "a26fd8a3-32d6-46ef-8488-fd71a5b29615", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 361.498, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:42.686249+00:00", "event": "http_request", "request_id": "c4fb300c-cd51-46db-a5d6-5f401373b5d7", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 303.866, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:42.732049+00:00", "event": "http_request", "request_id": "c85414ab-8e81-42a3-b674-cb89b38cbe24", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 349.58, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:42.757186+00:00", "event": "http_request", "request_id": "46aea4ef-a887-47eb-b267-06265574c164", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 349.688, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:42.785253+00:00", "event": "http_request", "request_id": "deccff59-0abe-433c-9983-d0a283b6db7a", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 359.364, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:42.787520+00:00", "event": "http_request", "request_id": "4f8f46b0-904e-4ebe-be5a-78d228b6d49c", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 378.074, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:42.807971+00:00", "event": "http_request", "request_id": "181764ba-6b94-4624-92db-5645b17a3527", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 254.868, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:42.909964+00:00", "event": "http_request", "request_id": "a204767f-bd61-4c58-b82f-e725e5b07ced", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 267.115, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:42.935967+00:00", "event": "http_request", "request_id": "7723d0ff-8d05-4ca8-87d6-8f197beb7fc0", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 253.378, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:43.044908+00:00", "event": "http_request", "request_id": "27b5a5d5-2f1c-4409-81e7-cdcbda77dc2a", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 357.203, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:43.059802+00:00", "event": "http_request", "request_id": "1df92f23-7b7e-4c92-9bd7-4ea4895d7443", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 322.706, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:43.070020+00:00", "event": "http_request", "request_id": "e60fcb76-4c7f-46fc-844f-6b3e27ef8483", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 332.84, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:43.111532+00:00", "event": "http_request", "request_id": "e67d36ec-60fc-4523-aa9b-6917d416117d", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 354.697, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:43.142250+00:00", "event": "http_request", "request_id": "3d759039-e521-40a4-acf0-01ba5699255b", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 363.19, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:43.152110+00:00", "event": "http_request", "request_id": "676cf993-61eb-4bb5-ba30-c40dc534383f", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 318.589, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:43.158893+00:00", "event": "http_request", "request_id": "5b2c7e3f-87bc-473e-9a7e-147d35d8a7bd", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 341.516, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:43.213433+00:00", "event": "http_request", "request_id": "d28329b1-3a90-4b56-9c2c-5cae10aa6548", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 397.504, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:43.235847+00:00", "event": "http_request", "request_id": "50a3867d-48ee-4ec8-9e4f-b50ca5a6171f", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 306.252, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:43.266316+00:00", "event": "http_request", "request_id": "952bd2d6-d1a9-49c0-bdbb-a3d0d8888bfc", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 257.144, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:43.413265+00:00", "event": "http_request", "request_id": "d0a3b93c-05b6-4c98-9a55-5417d078c75a", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 348.092, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:43.450581+00:00", "event": "http_request", "request_id": "126856e3-0ced-42ca-b378-bab23967ffdd", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 308.588, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:43.489952+00:00", "event": "http_request", "request_id": "dc6dd18a-6e34-4aea-9128-ff8f4e8d9ef5", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 304.623, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:43.506829+00:00", "event": "http_request", "request_id": "ef5929a9-2f9d-4bd9-b6ed-7ad8db23e639", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 370.078, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:43.536276+00:00", "event": "http_request", "request_id": "f41c8202-5bb6-417d-9316-8c4dd4e17593", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 384.325, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:43.571009+00:00", "event": "http_request", "request_id": "2fc8eb6f-ea21-46ea-9245-f8f8c81531a1", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 385.596, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:43.578610+00:00", "event": "http_request", "request_id": "54de1d9a-11ed-49fa-b072-33dd8950d2f9", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 406.417, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:43.598542+00:00", "event": "http_request", "request_id": "2fe4482a-ed4d-4e40-a2b0-ee2c06a245c8", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 360.053, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:43.606700+00:00", "event": "http_request", "request_id": "862b1861-700f-45a6-895b-9f7b67f685bb", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 343.566, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:43.607820+00:00", "event": "http_request", "request_id": "ea46964e-ca61-486b-b25a-00378a171360", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 306.175, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:43.692688+00:00", "event": "http_request", "request_id": "db89d283-9925-4c55-95bd-17ffe179763c", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 245.236, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:43.740730+00:00", "event": "http_request", "request_id": "1cddf7a6-fc70-40e7-942e-a11915badbfe", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 244.087, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:43.742450+00:00", "event": "http_request", "request_id": "27a3658c-0285-49ec-a307-c4df31f72a27", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 155.304, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:43.746020+00:00", "event": "http_request", "request_id": "10476dfa-bf89-48f4-9cb8-e6e17ff06267", "method": "POST", "path": "/predict", "status_code": 200, "latency_ms": 218.766, "model_version": "5"}
+{"timestamp": "2026-12-19T12:36:46.386193+00:00", "event": "http_request", "request_id": "297f686d-862a-4bd4-af29-8b603e5a640f", "method": "GET", "path": "/health", "status_code": 200, "latency_ms": 0.584, "model_version": "5"}
+{"timestamp": "2026-12-19T12:37:16.562784+00:00", "event": "http_request", "request_id": "e6c00899-349f-4bf3-afcd-b5388d342885", "method": "GET", "path": "/health", "status_code": 200, "latency_ms": 2.505, "model_version": "5"}
+INFO:     172.17.0.1:34622 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34618 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34662 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34654 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34638 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34688 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34674 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34636 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34700 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34714 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34720 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34736 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34742 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34750 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34776 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34774 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34762 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34786 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34802 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34788 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34804 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34810 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34820 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34830 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34840 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34848 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34846 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34856 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34862 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34874 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34890 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34884 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34898 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34914 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34928 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34940 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34954 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34960 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34972 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34978 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34990 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34988 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34986 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:35000 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:35010 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:35014 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:35042 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:35078 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:35026 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:35058 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:35086 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:35062 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:35096 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:35100 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:35112 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:35124 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:35136 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:35158 - "POST /predict HTTP/1.1" 200 OK
+INFO:     172.17.0.1:35144 - "POST /predict HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51626 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:48312 - "GET /health HTTP/1.1" 200 OK

@@ -1,0 +1,23 @@
+{
+    "total_http_requests": 653,
+    "prediction_requests": 632,
+    "successful_predictions": 631,
+    "client_errors": 1,
+    "server_errors": 0,
+    "client_error_rate_pct": 0.158,
+    "server_error_rate_pct": 0.0,
+    "status_codes": {
+        "200": 631,
+        "422": 1
+    },
+    "model_versions": {
+        "5": 632
+    },
+    "server_latency_ms": {
+        "mean": 175.472,
+        "p50": 165.268,
+        "p95": 404.012,
+        "p99": 465.745,
+        "max": 501.005
+    }
+}

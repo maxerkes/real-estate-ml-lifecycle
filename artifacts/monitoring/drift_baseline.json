@@ -1,0 +1,8 @@
+{
+    "scenario": "baseline",
+    "n_features": 36,
+    "ok_features": 36,
+    "warning_features": 0,
+    "critical_features": 0,
+    "drifted_features": []
+}

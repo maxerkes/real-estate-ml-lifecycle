@@ -4,7 +4,9 @@ import logging
 from contextlib import asynccontextmanager
 from uuid import uuid4
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Request
+
+from app.middleware import register_middleware
 
 from app.model import ModelService
 
@@ -16,8 +18,12 @@ from app.schemas import (
 )
 
 
-SERVICE_VERSION = "1.0.0"
+SERVICE_VERSION = "1.1.0"
 
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(message)s",
+)
 logger = logging.getLogger(__name__)
 
 model_service = ModelService()
@@ -42,6 +48,7 @@ app = FastAPI(
     version=SERVICE_VERSION,
     lifespan=lifespan,
 )
+register_middleware(app, model_service)
 
 
 @app.get(
@@ -77,19 +84,23 @@ def version():
     return VersionResponse(
         service_version=SERVICE_VERSION,
         model_name=model_service.model_name,
-        model_version=model_service.model_version,
-        run_id=model_service.run_id,
+        model_version=model_service.model_version, # type: ignore
+        run_id=model_service.run_id, # type: ignore
         n_features=len(model_service.features),
     )
+
 
 
 @app.post(
     "/predict",
     response_model=PredictResponse,
 )
-def predict(request: PredictRequest):
+def predict(
+    request: PredictRequest,
+    http_request: Request,
+):
 
-    request_id = str(uuid4())
+    request_id = http_request.state.request_id
 
     if not model_service.is_loaded:
         raise HTTPException(
@@ -118,6 +129,6 @@ def predict(request: PredictRequest):
 
     return PredictResponse(
         prediction=prediction,
-        model_version=model_service.model_version,
+        model_version=model_service.model_version, # type: ignore
         request_id=request_id,
     )

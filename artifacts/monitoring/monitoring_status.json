@@ -1,0 +1,37 @@
+{
+    "overall_status": "ok",
+    "checks": {
+        "p95_latency_ms": {
+            "value": 404.012,
+            "thresholds": {
+                "warning": 500,
+                "critical": 1000
+            },
+            "status": "ok"
+        },
+        "p99_latency_ms": {
+            "value": 465.745,
+            "thresholds": {
+                "warning": 750,
+                "critical": 1500
+            },
+            "status": "ok"
+        },
+        "server_error_rate_pct": {
+            "value": 0.0,
+            "thresholds": {
+                "warning": 1.0,
+                "critical": 5.0
+            },
+            "status": "ok"
+        },
+        "client_error_rate_pct": {
+            "value": 0.158,
+            "thresholds": {
+                "warning": 5.0,
+                "critical": 15.0
+            },
+            "status": "ok"
+        }
+    }
+}

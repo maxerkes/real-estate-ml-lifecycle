@@ -1,0 +1,30 @@
+{
+    "scenario": "simulated",
+    "n_features": 36,
+    "ok_features": 33,
+    "warning_features": 0,
+    "critical_features": 3,
+    "drifted_features": [
+        {
+            "feature": "ROOMNUMBER",
+            "psi": 4.072322816542412,
+            "status": "critical",
+            "reference_missing_pct": 0.0,
+            "current_missing_pct": 0.0
+        },
+        {
+            "feature": "CONSTRUCTEDAREA",
+            "psi": 0.6509649493490811,
+            "status": "critical",
+            "reference_missing_pct": 0.0,
+            "current_missing_pct": 0.0
+        },
+        {
+            "feature": "DISTANCE_TO_CITY_CENTER",
+            "psi": 0.4492643637552407,
+            "status": "critical",
+            "reference_missing_pct": 0.0,
+            "current_missing_pct": 0.0
+        }
+    ]
+}

@@ -56,7 +56,7 @@ def test_version(client):
 
     data = response.json()
 
-    assert data["service_version"] == "1.0.0"
+    assert data["service_version"] == "1.1.0"
     assert data["model_name"] == "madrid-price-predictor"
     assert data["model_version"] == "1"
     assert data["run_id"] == "test-run"
@@ -232,3 +232,79 @@ def test_model_unavailable(client, valid_payload):
     assert health_response.status_code == 503
     assert version_response.status_code == 503
     assert predict_response.status_code == 503
+
+
+def test_request_id_header(client, valid_payload):
+
+    response = client.post(
+        "/predict",
+        json=valid_payload,
+    )
+
+    assert response.status_code == 200
+
+    assert (
+        response.headers["X-Request-ID"]
+        == response.json()["request_id"]
+    )
+
+
+def test_invalid_request_has_request_id(
+    client,
+    valid_payload,
+):
+
+    valid_payload["CONSTRUCTEDAREA"] = -100
+
+    response = client.post(
+        "/predict",
+        json=valid_payload,
+    )
+
+    assert response.status_code == 422
+
+    UUID(response.headers["X-Request-ID"])
+
+
+def test_request_logging(
+    client,
+    valid_payload,
+    caplog,
+):
+
+    import json
+    import logging
+
+    with caplog.at_level(
+        logging.INFO,
+        logger="ml_service.requests",
+    ):
+
+        response = client.post(
+            "/predict",
+            json=valid_payload,
+        )
+
+    assert response.status_code == 200
+
+    records = [
+        json.loads(record.message)
+        for record in caplog.records
+        if record.name == "ml_service.requests"
+    ]
+
+    assert len(records) == 1
+
+    record = records[0]
+
+    assert record["event"] == "http_request"
+    assert record["method"] == "POST"
+    assert record["path"] == "/predict"
+    assert record["status_code"] == 200
+    assert record["latency_ms"] >= 0
+    assert record["model_version"] == "1"
+
+    assert (
+        record["request_id"]
+        == response.json()["request_id"]
+    )

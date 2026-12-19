@@ -64,3 +64,22 @@ GEO_BOUNDS = {
     "longitude_min": -4.0,
     "longitude_max": -3.4,
 }
+
+MONITORING_THRESHOLDS = {
+    "p95_latency_ms": {
+        "warning": 500,
+        "critical": 1000,
+    },
+    "p99_latency_ms": {
+        "warning": 750,
+        "critical": 1500,
+    },
+    "server_error_rate_pct": {
+        "warning": 1.0,
+        "critical": 5.0,
+    },
+    "client_error_rate_pct": {
+        "warning": 5.0,
+        "critical": 15.0,
+    },
+}
